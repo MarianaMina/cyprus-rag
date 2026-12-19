@@ -49,4 +49,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 ## Progress
 
 - [x] Step 1: project skeleton, docker postgres with pgvector
-- [ ] Step 2: listing schema and spec (next)
+- [x] Step 2: listing schema and spec
+- [ ] Step 3: synthetic dataset (next)
