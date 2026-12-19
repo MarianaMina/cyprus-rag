@@ -55,3 +55,30 @@ class Listing(BaseModel):
     size_m2: int = Field(gt=0, lt=5000)
     features: list[Feature] = Field(default_factory=list)
     listing_date: date
+
+
+class Vibe(str, Enum):
+    """Semantic qualities a description may express. Hidden ground truth for evals."""
+
+    QUIET = "quiet"
+    FAMILY_FRIENDLY = "family_friendly"
+    MODERN = "modern"
+    LUXURY = "luxury"
+    COZY = "cozy"
+
+
+class Truth(BaseModel):
+    """Hidden facts about how a listing was generated. Never shown to the assistant.
+
+    `features` on the Listing is the structured truth; `mentioned_features` is what the
+    description text actually says (some true features are deliberately left out).
+    """
+
+    mentioned_features: list[Feature]
+    vibes: list[Vibe]
+    style: str
+
+
+class DatasetRow(BaseModel):
+    listing: Listing
+    truth: Truth
