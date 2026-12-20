@@ -54,4 +54,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 4: postgres schema and idempotent ingestion
 - [x] Step 5: embeddings with pgvector
 - [x] Step 6: keyword search
-- [ ] Step 7: vector search with filters (next)
+- [x] Step 7: vector search with filters
+- [ ] Step 8: hybrid search with RRF (next)
