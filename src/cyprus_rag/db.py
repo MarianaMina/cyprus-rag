@@ -38,5 +38,13 @@ CREATE INDEX IF NOT EXISTS listings_features_idx ON listings USING GIN (features
 """
 
 
+EMBED_DIM = 384  # multilingual-e5-small
+
+EMBEDDING_SQL = f"""
+ALTER TABLE listings ADD COLUMN IF NOT EXISTS embedding vector({EMBED_DIM});
+"""
+
+
 def init_schema(conn: psycopg.Connection) -> None:
     conn.execute(SCHEMA_SQL)
+    conn.execute(EMBEDDING_SQL)
