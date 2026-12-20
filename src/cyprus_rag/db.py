@@ -45,6 +45,18 @@ ALTER TABLE listings ADD COLUMN IF NOT EXISTS embedding vector({EMBED_DIM});
 """
 
 
+# Keyword search column. Postgres keeps it in sync with title + description on its own.
+# English and Greek stemmers are both applied, so "pools" ~ "pool" and "πισίνες" ~ "πισίνα".
+KEYWORD_SQL = """
+ALTER TABLE listings ADD COLUMN IF NOT EXISTS tsv tsvector GENERATED ALWAYS AS (
+    to_tsvector('english', title || ' ' || description) ||
+    to_tsvector('greek',   title || ' ' || description)
+) STORED;
+CREATE INDEX IF NOT EXISTS listings_tsv_idx ON listings USING GIN (tsv);
+"""
+
+
 def init_schema(conn: psycopg.Connection) -> None:
     conn.execute(SCHEMA_SQL)
     conn.execute(EMBEDDING_SQL)
+    conn.execute(KEYWORD_SQL)

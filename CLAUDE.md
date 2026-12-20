@@ -53,4 +53,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 3: synthetic dataset
 - [x] Step 4: postgres schema and idempotent ingestion
 - [x] Step 5: embeddings with pgvector
-- [ ] Step 6: keyword search (next)
+- [x] Step 6: keyword search
+- [ ] Step 7: vector search with filters (next)
