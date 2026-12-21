@@ -61,4 +61,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 11: answers with citations
 - [x] Step 12: wrap it in an API
 - [x] Step 13: golden evaluation set
-- [ ] Step 14: retrieval metrics (next)
+- [x] Step 14: retrieval metrics
+- [ ] Step 15: answer-quality evals (next)
