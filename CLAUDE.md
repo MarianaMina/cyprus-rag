@@ -55,4 +55,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 5: embeddings with pgvector
 - [x] Step 6: keyword search
 - [x] Step 7: vector search with filters
-- [ ] Step 8: hybrid search with RRF (next)
+- [x] Step 8: hybrid search with RRF
+- [ ] Step 9: LLM query parsing into filters (next)

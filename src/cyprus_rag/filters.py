@@ -28,6 +28,11 @@ class Filters(BaseModel):
 
     def to_sql(self) -> tuple[str, dict]:
         """Return (WHERE clause or '', parameters). Values are always passed as parameters."""
+        conds, params = self.conditions()
+        return ("WHERE " + " AND ".join(conds)) if conds else "", params
+
+    def conditions(self) -> tuple[list[str], dict]:
+        """The individual SQL conditions, for queries that add their own (e.g. keyword search)."""
         conds, params = [], {}
         if self.district:
             conds.append("district = %(f_district)s"); params["f_district"] = self.district.value
@@ -43,4 +48,4 @@ class Filters(BaseModel):
             conds.append("bedrooms <= %(f_max_bed)s"); params["f_max_bed"] = self.max_bedrooms
         if self.features:
             conds.append("features @> %(f_features)s::text[]"); params["f_features"] = [f.value for f in self.features]
-        return ("WHERE " + " AND ".join(conds)) if conds else "", params
+        return conds, params
