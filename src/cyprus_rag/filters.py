@@ -4,12 +4,20 @@ Numbers and yes/no facts are filtered by the database, never by the AI. In Step 
 will fill this same model from a question; Pydantic then validates what it produced.
 """
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from .schema import District, Feature, PropertyType
 
 
 class Filters(BaseModel):
+    # A misspelled key (e.g. "maxPrice") must fail loudly, not silently drop the price limit.
+    # "required": the LLM must write every box (null or [] if unused), in order. With optional
+    # boxes it skipped max_price whenever bedrooms came first in the question, and could not go back.
+    model_config = ConfigDict(
+        extra="forbid",
+        json_schema_extra=lambda schema: schema.update(required=list(schema["properties"])),
+    )
+
     district: District | None = None
     type: PropertyType | None = None
     min_price: int | None = Field(default=None, ge=0)
@@ -17,6 +25,7 @@ class Filters(BaseModel):
     min_bedrooms: int | None = Field(default=None, ge=0)
     max_bedrooms: int | None = Field(default=None, ge=0)
     features: list[Feature] = Field(default_factory=list)  # the listing must have ALL of these
+    exclude_features: list[Feature] = Field(default_factory=list)  # and NONE of these
 
     @model_validator(mode="after")
     def _ranges_make_sense(self):
@@ -24,6 +33,8 @@ class Filters(BaseModel):
             raise ValueError("min_price is greater than max_price")
         if self.min_bedrooms is not None and self.max_bedrooms is not None and self.min_bedrooms > self.max_bedrooms:
             raise ValueError("min_bedrooms is greater than max_bedrooms")
+        if set(self.features) & set(self.exclude_features):
+            raise ValueError("a feature is both required and excluded")
         return self
 
     def to_sql(self) -> tuple[str, dict]:
@@ -48,4 +59,9 @@ class Filters(BaseModel):
             conds.append("bedrooms <= %(f_max_bed)s"); params["f_max_bed"] = self.max_bedrooms
         if self.features:
             conds.append("features @> %(f_features)s::text[]"); params["f_features"] = [f.value for f in self.features]
+        if self.exclude_features:
+            # && means "the two lists share at least one item".
+            # Each condition must start with its column name: keyword search prefixes "l." to it.
+            conds.append("features && %(f_exclude)s::text[] IS FALSE")
+            params["f_exclude"] = [f.value for f in self.exclude_features]
         return conds, params

@@ -71,3 +71,15 @@ def test_a_query_keyword_search_cannot_answer_still_works(conn):
 
 def test_empty_query(conn):
     assert hybrid_search(conn, "  ") == []
+
+
+def test_excluded_feature_never_appears_in_results():
+    """Runs through both keyword and vector search, which build the SQL differently."""
+    filters = Filters(type="villa", exclude_features=["pool"])
+    with get_conn() as conn:
+        ids = [r["id"] for r in hybrid_search(conn, "villa with pool", filters=filters)]
+        with_pool = conn.execute(
+            "SELECT count(*) FROM listings WHERE id = ANY(%s) AND 'pool' = ANY(features)", (ids,)
+        ).fetchone()
+    assert ids
+    assert list(with_pool.values() if isinstance(with_pool, dict) else with_pool) == [0]
