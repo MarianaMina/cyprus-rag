@@ -57,4 +57,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 7: vector search with filters
 - [x] Step 8: hybrid search with RRF
 - [x] Step 9: LLM query parsing into filters
-- [ ] Step 10: reranking (next)
+- [x] Step 10: reranking
+- [ ] Step 11: answers with citations (next)

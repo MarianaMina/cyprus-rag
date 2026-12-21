@@ -49,19 +49,20 @@ def p10(hits, ok):
     return sum(ok(by_id[h["id"]]) for h in hits[:10]) / 10 if hits else 0.0
 
 
-with get_conn() as conn:
-    print(f"{'query':<52}{'chance':>7}{'keyword':>9}{'vector':>8}{'hybrid':>8}")
-    results = []
-    for group, q, ok in QUERIES:
-        chance = sum(ok(r) for r in rows) / len(rows)
-        kw, vec, hyb = (p10(keyword_search(conn, q, k=10), ok), p10(vector_search(conn, q, k=10), ok),
-                        p10(hybrid_search(conn, q, k=10), ok))
-        results.append((group, q, kw, vec, hyb))
-        best = max(kw, vec)
-        flag = "  <- hybrid beats both" if hyb > best else "  <- hybrid LOSES to the best single" if hyb < best else ""
-        print(f"[{group:<7}] {q:<42}{chance:>7.0%}{kw:>9.0%}{vec:>8.0%}{hyb:>8.0%}{flag}")
-    print("\naverage P@10 by group:")
-    for g in ["exact", "meaning", "hard", "mixed", None]:
-        rs = [r for r in results if g is None or r[0] == g]
-        print(f"  {(g or 'ALL'):<8} (n={len(rs):>2})  keyword {sum(r[2] for r in rs)/len(rs):>4.0%}   "
-              f"vector {sum(r[3] for r in rs)/len(rs):>4.0%}   hybrid {sum(r[4] for r in rs)/len(rs):>4.0%}")
+if __name__ == "__main__":
+    with get_conn() as conn:
+        print(f"{'query':<52}{'chance':>7}{'keyword':>9}{'vector':>8}{'hybrid':>8}")
+        results = []
+        for group, q, ok in QUERIES:
+            chance = sum(ok(r) for r in rows) / len(rows)
+            kw, vec, hyb = (p10(keyword_search(conn, q, k=10), ok), p10(vector_search(conn, q, k=10), ok),
+                            p10(hybrid_search(conn, q, k=10), ok))
+            results.append((group, q, kw, vec, hyb))
+            best = max(kw, vec)
+            flag = "  <- hybrid beats both" if hyb > best else "  <- hybrid LOSES to the best single" if hyb < best else ""
+            print(f"[{group:<7}] {q:<42}{chance:>7.0%}{kw:>9.0%}{vec:>8.0%}{hyb:>8.0%}{flag}")
+        print("\naverage P@10 by group:")
+        for g in ["exact", "meaning", "hard", "mixed", None]:
+            rs = [r for r in results if g is None or r[0] == g]
+            print(f"  {(g or 'ALL'):<8} (n={len(rs):>2})  keyword {sum(r[2] for r in rs)/len(rs):>4.0%}   "
+                  f"vector {sum(r[3] for r in rs)/len(rs):>4.0%}   hybrid {sum(r[4] for r in rs)/len(rs):>4.0%}")
