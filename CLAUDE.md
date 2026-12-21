@@ -58,4 +58,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 8: hybrid search with RRF
 - [x] Step 9: LLM query parsing into filters
 - [x] Step 10: reranking
-- [ ] Step 11: answers with citations (next)
+- [x] Step 11: answers with citations
+- [ ] Step 12: wrap it in an API (next)
