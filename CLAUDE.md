@@ -59,4 +59,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 9: LLM query parsing into filters
 - [x] Step 10: reranking
 - [x] Step 11: answers with citations
-- [ ] Step 12: wrap it in an API (next)
+- [x] Step 12: wrap it in an API
+- [ ] Step 13: golden evaluation set (next)

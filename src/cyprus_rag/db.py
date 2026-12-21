@@ -8,7 +8,7 @@ load_dotenv()
 
 def get_conn() -> psycopg.Connection:
     url = os.environ.get("DATABASE_URL", "postgresql://rag:rag@localhost:5432/rag")
-    return psycopg.connect(url)
+    return psycopg.connect(url, connect_timeout=5)  # fail instead of hanging if the database is down
 
 
 # The listings table. Hidden ground truth (`truth`) is NOT stored here: the assistant
