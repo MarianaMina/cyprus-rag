@@ -69,5 +69,9 @@ def test_denying_a_listing_the_person_asked_about_is_fine():
     assert check("I have no listing_999.", question="Tell me about listing_999").ok
 
 
+def test_the_count_of_listings_shown_is_allowed_on_a_cited_line():
+    assert check("Both are 1-bedroom [listing_1] [listing_2], and all 2 are flats.").ok
+
+
 def test_capitalised_id_is_not_read_as_a_number():
     assert check("Listing_2 is the biggest at 90 m2.").ok

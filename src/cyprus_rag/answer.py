@@ -123,7 +123,8 @@ def check_answer(answer: str, question: str, rows: list[dict]) -> Check:
     """Are all cited ids real, and does every number come from the right listing?
 
     A line that cites listings may only use numbers from THOSE listings (or the question), so a
-    price moved from one listing to another is caught. Other lines may use any retrieved number.
+    price moved from one listing to another is caught.
+    The number of listings shown ("all 5 are ...") is always allowed. Other lines may use any retrieved number.
     """
     answer, question = (LISTING_ID.sub(lambda m: m[0].lower(), s) for s in (answer, question))
     cards = {r["id"]: numbers_in(format_listing(r)) for r in rows}
@@ -134,7 +135,7 @@ def check_answer(answer: str, question: str, rows: list[dict]) -> Check:
     unknown_numbers = []
     for line in answer.splitlines():
         here = [i for c in CITATION.findall(line) for i in LISTING_ID.findall(c) if i in cards]
-        allowed = numbers_in(question).union(*(cards[i] for i in here)) if here else anywhere
+        allowed = (numbers_in(question) | {float(len(rows))}).union(*(cards[i] for i in here)) if here else anywhere
         for value in sorted(numbers_in(line) - allowed):
             unknown_numbers.append(f"{value:g} in: {line.strip()[:80]}")
     return Check(sorted((cited | mentioned) - set(cards)), unknown_numbers)

@@ -1,0 +1,1014 @@
+{
+ "g002": {
+  "key": "9690f9ae62d68aaa15a8976878656f9df6219d598925f69a56bd86ea3ebf8209",
+  "question": "μονοκατοικία 4 υπνοδωμάτια με αυλή κοντά σε σχολείο και παιδική χαρά",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1743",
+   "listing_1101",
+   "listing_540",
+   "listing_723",
+   "listing_1236"
+  ],
+  "answer": "Δεν βρήκα **μονοκατοικία με 4 υπνοδωμάτια**. Όλες οι διαθέσιμες έχουν 5 υπνοδωμάτια. Καμία αγγελία δεν αναφέρει **παιδική χαρά**.\n\nΟι πιο κοντινές επιλογές είναι μονοκατοικίες 5 υπνοδωματίων με κήπο που αναφέρουν ότι βρίσκονται κοντά σε σχολεία:\n\n- **Peyia, Πάφος**: €710,000, 5 υπνοδωμάτια, 4 μπάνια, 247 τ.μ., με πισίνα, κήπο, μπαλκόνι και χώρο στάθμευσης. Βρίσκεται σε ήσυχη γειτονιά κοντά σε σχολεία [listing_1101].\n- **Old Town, Λεμεσός**: €735,000, 5 υπνοδωμάτια, 5 μπάνια, 217 τ.μ., με πισίνα, ιδιωτικό κήπο, στεγασμένο parking και κλιματισμό. Βρίσκεται κοντά σε σχολεία [listing_1743].\n- **Old Town, Λεμεσός**: €780,000, 5 υπνοδωμάτια, 4 μπάνια, 218 τ.μ., με κήπο, parking, κλιματισμό και θέα θάλασσα. Βρίσκεται κοντά σε σχολεία [listing_540].\n\nΓια την απόσταση από παιδική χαρά, ρωτήστε απευθείας τον πωλητή.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g003": {
+  "key": "fccc0679a0ca5c72623aac4b156b607e55da009eab636428cf7fe9ceac04a078",
+  "question": "diamerisma pros polisi kolonaki 2 ypnodomatia anakainismeno",
+  "category": "no_answer",
+  "listing_ids": [
+   "listing_538",
+   "listing_447",
+   "listing_1315",
+   "listing_605",
+   "listing_452"
+  ],
+  "answer": "Δεν βρέθηκε διαμέρισμα στο Κολωνάκι στις διαθέσιμες καταχωρήσεις. Όλες αφορούν την Κύπρο. Καμία δεν αναφέρει ότι είναι ανακαινισμένη.\n\nΔιαμερίσματα 2 υπνοδωματίων που υπάρχουν:\n\n- **Γερμασόγεια, Λεμεσός**: €420,000, 2 υπνοδωμάτια, 2 μπάνια, 85 τ.μ. Διαθέτει πισίνα, μπαλκόνι και κλιματισμό [listing_538]. Η περιγραφή αναφέρει «σύγχρονη κατασκευή», όχι ανακαίνιση [listing_538].\n- **Γερμασόγεια, Λεμεσός**: €335,000, 2 υπνοδωμάτια, 2 μπάνια, 83 τ.μ. Διαθέτει μπαλκόνι και πάρκινγκ [listing_452].\n- **Έγκωμη, Λευκωσία**: €255,000, 2 υπνοδωμάτια, 2 μπάνια, 105 τ.μ. Διαθέτει πάρκινγκ και κλιματισμό. Η τιμή είναι συζητήσιμη [listing_1315].\n\nΘέλετε να δείτε κάποιο από αυτά πιο αναλυτικά;",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g004": {
+  "key": "72d0ab77b505c69547b5fa7eea3deec4e87807a7c8d4c3cba743763f9f0e7a70",
+  "question": "apartmnet 2 bedrom near bus station cheep with elevater first flor",
+  "category": "typos",
+  "listing_ids": [],
+  "answer": "What is your maximum budget for the apartment?",
+  "asked_for_budget": true,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g005": {
+  "key": "fb2520e8150d578c231e5a0734fca8a27b6880920777f2565e8537bda5f39f24",
+  "question": "apartment, not basement, not ground floor, not next to bars, not on a busy road",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1486",
+   "listing_659",
+   "listing_472",
+   "listing_609",
+   "listing_981"
+  ],
+  "answer": "None of the listings state which floor the apartment is on, whether it is a basement, or whether bars are nearby, so I can't confirm those points. Here is what the listings do say about noise and location:\n\n- **Strovolos, Nicosia, 1 bed, 77 m², €145000**: described as a \"very quiet location\", with a balcony [listing_1486].\n- **Strovolos, Nicosia, 2 bed, 86 m², €235000**: described as a \"very quiet location\", with a private garden. A garden may suggest a ground-floor unit, but the listing doesn't say [listing_659].\n- **Strovolos, Nicosia, 2 bed, 94 m², €155000**: described as a \"very quiet location\", with a balcony [listing_472].\n- **Strovolos, Nicosia, 1 bed, 74 m², €170000**: described as \"set on a quiet residential street\", with a balcony [listing_609].\n- **Sotira, Famagusta, 2 bed, 77 m², €170000**: described as a \"very quiet location\", with a balcony [listing_981].\n\nThese descriptions come from the sellers. Ask the agent about the floor level and the surroundings, or visit in person, before deciding.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g006": {
+  "key": "a9222defe1acbc9e7505a650c771f5f40db70b342adde60e8bbff3b0cee66b5e",
+  "question": "beachfront villa in Mykonos with pool for under €100,000",
+  "category": "no_answer",
+  "listing_ids": [],
+  "answer": "Mykonos is in Greece, and our listings only cover Cyprus. Which Cyprus district would you like to search: Nicosia, Limassol, Larnaca, Paphos or Famagusta?",
+  "asked_for_budget": true,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g007": {
+  "key": "3ef084061c3033e159768cce92306571c665368eb1a9e64054c8619b0bae15d5",
+  "question": "apartment with a home office, fibre internet, quiet street, near cafés",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1707",
+   "listing_1232",
+   "listing_970",
+   "listing_581",
+   "listing_1073"
+  ],
+  "answer": "None of the listings mention a **home office**, **fibre internet** or **nearby cafés**, so I can't confirm those for any property.\n\nAll five apartments are described as being on a **quiet residential street**:\n\n- **Strovolos, Nicosia**: 3 bed / 3 bath, 112 m², offers over €220,000 [listing_1707]\n- **Paralimni, Famagusta**: 2 bed / 2 bath, 90 m², €260,000 [listing_1232]\n- **Deryneia, Famagusta**: 2 bed / 1 bath, 103 m², €235,000, price negotiable [listing_970]\n- **Lakatamia, Nicosia**: 1 bed / 1 bath, 73 m², €115,000, recently renovated [listing_581]\n- **Deryneia, Famagusta**: 1 bed / 1 bath, 73 m², €95,000, recently renovated, title deeds available [listing_1073]\n\nThe 3-bedroom in Strovolos [listing_1707] and the 2-bedroom apartments [listing_1232][listing_970] have extra rooms that could work as an office. Ask the sellers about internet and what's nearby.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g008": {
+  "key": "390d0e6ce14121cbdd8ee725e900c98f2cf9abff3ccfabff930f471438763181",
+  "question": "σπίτι που δέχεται σκύλο και γάτα, με μπαλκόνι ή κήπο",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1296",
+   "listing_1491",
+   "listing_1825",
+   "listing_1091",
+   "listing_1818"
+  ],
+  "answer": "Καμία αγγελία δεν αναφέρει αν επιτρέπονται κατοικίδια (σκύλος ή γάτα), οπότε δεν μπορώ να το επιβεβαιώσω. Ως μονοκατοικίες προς πώληση, ενδεχομένως να μην υπάρχει τέτοιος περιορισμός, αλλά ρωτήστε τον πωλητή.\n\nΌλα τα σπίτια έχουν κήπο ή μπαλκόνι:\n\n- **Livadia, Larnaca**: €200,000, 2 υπνοδωμάτια, 124 τ.μ., κήπος, πισίνα, επιπλωμένο [listing_1091]\n- **Pyla, Larnaca**: €290,000, 3 υπνοδωμάτια, 156 τ.μ., κήπος, πισίνα, κοντά στη θάλασσα [listing_1296]\n- **Lakatamia, Nicosia**: €335,000, 5 υπνοδωμάτια, 214 τ.μ., κήπος και μπαλκόνι, πισίνα [listing_1818]\n- **Deryneia, Famagusta**: €345,000, 4 υπνοδωμάτια, 187 τ.μ., κήπος και μπαλκόνι, πισίνα [listing_1491]\n- **Mesa Geitonia, Limassol**: €460,000, 3 υπνοδωμάτια, 156 τ.μ., κήπος και μπαλκόνι [listing_1825]\n\nΓια τυχόν κανόνες σχετικά με κατοικίδια (π.χ. σε οικιστικά συγκροτήματα), συμβουλευτείτε τον πωλητή ή δικηγόρο.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g009": {
+  "key": "b5e3d67f9517b3a3bbc181359e50403987efdfac684e1e3316de2e5531b9144b",
+  "question": "house in Paphos under 300000",
+  "category": "filters",
+  "listing_ids": [
+   "listing_565",
+   "listing_1139",
+   "listing_118",
+   "listing_541",
+   "listing_728"
+  ],
+  "answer": "All five listings are houses in Paphos priced under €300,000:\n\n**Emba**\n- **€245,000**: 2 bed, 1 bath, 139 m². Garden, air conditioning, furnished. Recently renovated [listing_728].\n- **€275,000**: 2 bed, 2 bath, 125 m². Pool, garden, balcony, parking, air conditioning. Newly built. The seller asks for \"offers over €275,000\" [listing_565].\n- **€285,000**: 2 bed, 2 bath, 128 m². Balcony, air conditioning. Quiet location. The seller asks for \"offers over €285,000\" [listing_118].\n\n**Tala**\n- **€250,000**: 2 bed, 2 bath, 106 m². Garden, covered parking, air conditioning, furnished [listing_1139].\n- **€260,000**: 2 bed, 2 bath, 109 m². Garden, covered parking, air conditioning, furnished [listing_541].\n\nFor the two Emba listings marked \"offers over,\" the final price may end up above the listed figure [listing_565][listing_118].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g012": {
+  "key": "0bbcd1331ccb2f53e149302591f1f254f35110ef39c7ac45662005bb87581555",
+  "question": "studio in Larnaca up to 150k",
+  "category": "filters",
+  "listing_ids": [
+   "listing_496",
+   "listing_530",
+   "listing_1692",
+   "listing_1220",
+   "listing_1806"
+  ],
+  "answer": "All five listed studios in Larnaca are priced under €150,000:\n\n| Listing | Location | Price | Size | Features |\n|---|---|---|---|---|\n| [listing_496] | Aradippou | €45,000 | 27 m² | Covered parking, quiet street, title deeds available |\n| [listing_1220] | Aradippou | €45,000 | 29 m² | Balcony, air conditioning, quiet street, title deeds available |\n| [listing_530] | Aradippou | €75,000 | 33 m² | Balcony, air conditioning (seller asks for \"offers over €75,000\") |\n| [listing_1692] | Mackenzie | €75,000 | 32 m² | Covered parking, air conditioning, short walk to the beach |\n| [listing_1806] | Finikoudes | €100,000 | 32 m² | Balcony, covered parking, air conditioning, near beach and marina (seller asks for \"offers over €100,000\") |\n\nEach studio has 0 bedrooms and 1 bathroom [listing_496][listing_1220][listing_530][listing_1692][listing_1806].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g013": {
+  "key": "27f4cb9125b7b7623d8ac1ebc5aea1fb061a33c56c721f00f2da5cd5f86c3a72",
+  "question": "penthouse in Nicosia",
+  "category": "filters",
+  "listing_ids": [
+   "listing_1677",
+   "listing_1792",
+   "listing_1421",
+   "listing_1476",
+   "listing_1972"
+  ],
+  "answer": "Here are the 5 penthouses for sale in Nicosia:\n\n- **Lakatamia**: 2 bed, 2 bath, 111 m², €200,000. It has a balcony and covered parking and is furnished [listing_1792].\n- **Kaimakli**: 4 bed, 4 bath, 176 m², €345,000. It has a balcony, covered parking, air conditioning and sea views and is furnished [listing_1421].\n- **Kaimakli**: 4 bed, 4 bath, 188 m², €350,000. It has a balcony, covered parking and air conditioning and is furnished [listing_1677]. Sea view appears in its features but not in its description [listing_1677].\n- **Engomi**: 2 bed, 2 bath, 147 m², €475,000. It has a swimming pool, balcony and sea views [listing_1972].\n- **Strovolos**: 4 bed, 4 bath, 185 m², offers over €650,000. It has a balcony, covered parking and air conditioning and is furnished [listing_1476].\n\nNicosia is inland, so you may want to check the sea-view claims with the sellers.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g015": {
+  "key": "07100f61d9dd3804edac20e6cb26f59c5669b121d2e1d4125057fe73d9c1055a",
+  "question": "anything in Paphos with sea view under 250k",
+  "category": "filters",
+  "listing_ids": [
+   "listing_895",
+   "listing_661",
+   "listing_1267",
+   "listing_1696",
+   "listing_550"
+  ],
+  "answer": "All five listings are in Paphos, have a sea view and are priced under €250,000:\n\n- **Studio, Kato Paphos**: €65,000, 27 m², 1 bathroom, parking, near the beach [listing_1696]\n- **1-bed apartment, Peyia**: €160,000, 56 m², 1 bathroom, parking, A/C, near the beach, title deeds available [listing_895]\n- **2-bed apartment, Geroskipou**: €200,000, 78 m², 1 bathroom, covered parking, A/C, near the beach [listing_661]\n- **2-bed apartment, Peyia**: €220,000, 97 m², 2 bathrooms, balcony, covered parking, A/C, near the beach [listing_1267]\n- **2-bed apartment, Peyia**: €235,000, 93 m², 2 bathrooms, balcony, parking, A/C [listing_550]",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g016": {
+  "key": "4efcf6d069306699b7c3078a02d6df0a3b315ae0097be66b2323dad69afba2fc",
+  "question": "3 bedroom apartment in Larnaca",
+  "category": "filters",
+  "listing_ids": [
+   "listing_1215",
+   "listing_1081",
+   "listing_1865",
+   "listing_145",
+   "listing_547"
+  ],
+  "answer": "Here are the 3-bedroom apartments for sale in Larnaca:\n\n1. **Pyla – €180,000**: 3 bathrooms, 100 m². Balcony, covered parking, air conditioning, furnished [listing_1865].\n2. **Pyla – €220,000**: 3 bathrooms, 131 m². Balcony, covered parking, air conditioning. Described as a family home [listing_547].\n3. **Pyla – €240,000**: 3 bathrooms, 109 m². Balcony, covered parking. Quiet location. Title deeds available [listing_1081].\n4. **Aradippou – €255,000**: 3 bathrooms, 116 m². Balcony, covered parking, air conditioning [listing_1215].\n5. **Finikoudes – €500,000**: 2 bathrooms, 127 m². Balcony, parking, furnished, near the beach and marina. The seller notes the price is negotiable [listing_145].\n\nLet me know if you'd like to narrow these down by budget, area or features.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g017": {
+  "key": "4fb6affacfb05fc46dcbd6e345fe823cc3308558908865889045b2184fd57bd1",
+  "question": "furnished flat in Nicosia",
+  "category": "filters",
+  "listing_ids": [
+   "listing_1519",
+   "listing_29",
+   "listing_772",
+   "listing_864",
+   "listing_562"
+  ],
+  "answer": "All five listings are furnished apartments in Nicosia:\n\n- **Lakatamia**: 2 bed / 2 bath, 80 m², €115,000. It has a balcony and covered parking, and is described as being in a peaceful, calm neighbourhood [listing_772].\n- **Engomi**: 1 bed / 1 bath, 65 m², €130,000. It has a balcony and covered parking [listing_1519].\n- **Strovolos**: 3 bed / 3 bath, 99 m², €190,000. It has a balcony and air conditioning [listing_864].\n- **Aglantzia**: 3 bed / 3 bath, 119 m², €215,000. It has a balcony and air conditioning, and is described as recently renovated to a high standard [listing_562].\n- **Aglantzia**: 3 bed / 3 bath, 131 m², €240,000. It has a balcony and air conditioning [listing_29].\n\nEach seller asks for offers over the listed price.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g018": {
+  "key": "04eee8e71dfe8696f2bb0c3c063b16655cbb0f7bdcf5d2e4224eacdca1451680",
+  "question": "house with garden and parking in Nicosia",
+  "category": "filters",
+  "listing_ids": [
+   "listing_1818",
+   "listing_1730",
+   "listing_832",
+   "listing_1251",
+   "listing_394"
+  ],
+  "answer": "All five listings are houses in Nicosia with a garden and parking:\n\n- **Kaimakli**: 3 bedrooms, 3 bathrooms, 137 m², €180,000. Also has a balcony, air conditioning and furniture [listing_1730].\n- **Aglantzia**: 2 bedrooms, 1 bathroom, 143 m², €240,000. Also has air conditioning [listing_394].\n- **Aglantzia**: 4 bedrooms, 4 bathrooms, 199 m², €300,000. Also has air conditioning and furniture [listing_1251].\n- **Lakatamia**: 4 bedrooms, 3 bathrooms, 200 m², €320,000. Furnished [listing_832].\n- **Lakatamia**: 5 bedrooms, 5 bathrooms, 214 m², €335,000. Also has a pool, a balcony and furniture [listing_1818].\n\nThree of these ask for \"offers over\" the listed price, so the final price may be higher [listing_1730][listing_394][listing_1251].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g020": {
+  "key": "3aa5a3c6e01d247e9761aa5a4b7bae7088f197682f6e0825cf22e09efd6169ab",
+  "question": "villa over 800,000 euros",
+  "category": "filters",
+  "listing_ids": [
+   "listing_947",
+   "listing_1015",
+   "listing_1006",
+   "listing_380",
+   "listing_1003"
+  ],
+  "answer": "All five listed villas are priced over €800,000:\n\n- **Livadia, Larnaca**: €810000, 6 bedrooms, 6 bathrooms, 334 m², with a pool, garden, balcony, air conditioning and sea view [listing_947].\n- **Old Town, Limassol**: €985000, 4 bedrooms, 4 bathrooms, 260 m², with parking, near the beach [listing_1006].\n- **Finikoudes, Larnaca**: €1150000, 4 bedrooms, 4 bathrooms, 295 m², with a pool, garden and air conditioning, near the marina [listing_1015].\n- **Pyla, Larnaca**: €1200000, 6 bedrooms, 6 bathrooms, 389 m², with a garden, parking, air conditioning and sea view, near the beach [listing_380].\n- **Sotira, Famagusta**: €1245000, 6 bedrooms, 6 bathrooms, 389 m², with a pool and garden [listing_1003].\n\nTell me your preferred area, size or features and I can narrow these down.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g021": {
+  "key": "47845ab9041098580176cc439052fa69a555868846e38643854d0d8bfedca9bf",
+  "question": "apartments in Chloraka",
+  "category": "filters",
+  "listing_ids": [
+   "listing_1054",
+   "listing_1765",
+   "listing_569",
+   "listing_1077",
+   "listing_697"
+  ],
+  "answer": "There are 5 apartments for sale in Chloraka, Paphos. All have 2 bedrooms and 2 bathrooms:\n\n1. **€175,000**, 83 m². Balcony, parking, air conditioning, furnished. Quiet location [listing_569].\n2. **€245,000**, 97 m². Balcony, air conditioning, sea view. Recently renovated [listing_697].\n3. **€270,000**, 103 m². Balcony, parking, air conditioning, furnished, sea view. Quiet residential street [listing_1765].\n4. **€280,000**, 95 m². Garden, balcony, parking, sea view. Short walk to the beach [listing_1054].\n5. **€280,000**, 104 m². Balcony, parking, air conditioning, sea view. Short walk to the beach [listing_1077].\n\nLet me know if you'd like to narrow these down by budget or features.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g022": {
+  "key": "4a5a0be043725f78deafa5993d4b4df398073a546ca32f1d39ac3226c01e036c",
+  "question": "property in Germasogeia with air conditioning",
+  "category": "filters",
+  "listing_ids": [
+   "listing_560",
+   "listing_1568",
+   "listing_1222",
+   "listing_1995",
+   "listing_177"
+  ],
+  "answer": "All five listings in Germasogeia, Limassol have air conditioning:\n\n- **3-bedroom villa**: €840,000, 3 bathrooms, 208 m², with pool, garden, balcony and parking [listing_560]. The seller's description says \"Offers over €840,000\" [listing_560].\n- **2-bedroom penthouse**: €635,000, 1 bathroom, 118 m², with pool, balcony and parking, near the beach [listing_1568].\n- **Sea view 2-bedroom apartment**: €515,000, 1 bathroom, 103 m², with balcony and parking, near the beach [listing_1222].\n- **4-bedroom penthouse**: €1,260,000, 4 bathrooms, 225 m², with balcony and parking, near the beach. Title deeds are available [listing_1995].\n- **2-bedroom penthouse**: €605,000, 2 bathrooms, 139 m², with pool and balcony, near the beach [listing_177].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g023": {
+  "key": "9e1b04eb6b04163add3fe6b4971ea82dde6ab50a651ebd0f271866f6127c91db",
+  "question": "4 bed villa in Peyia",
+  "category": "filters",
+  "listing_ids": [
+   "listing_1872",
+   "listing_1098",
+   "listing_1843",
+   "listing_64",
+   "listing_1522"
+  ],
+  "answer": "Three 4-bedroom villas in Peyia, Paphos are listed:\n\n1. **€720,000**: 4 bedrooms, 4 bathrooms, 246 m². It has a pool, garden, balcony, parking and air conditioning, and it is near the beach. The seller describes the neighbourhood as peaceful and calm [listing_1098].\n\n2. **€890,000**: 4 bedrooms, 4 bathrooms, 242 m². It has a pool, garden and parking, comes furnished, has a sea view and is near the beach [listing_1872].\n\n3. **€980,000**: 4 bedrooms, 3 bathrooms, 276 m². It has a pool, garden and balcony, comes furnished and is near the beach [listing_1843].\n\nTwo more villas in Peyia have more bedrooms: one with 5 bedrooms at €950,000 [listing_64] and one with 6 bedrooms at €1,195,000 [listing_1522].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g029": {
+  "key": "b00dbbad8fafb7e7e033ed319e68cea80de516f3d13a6ed147dc731d1099c77c",
+  "question": "a snug little home with character",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1015",
+   "listing_1743",
+   "listing_1006",
+   "listing_1683",
+   "listing_1388"
+  ],
+  "answer": "None of these listings is really \"little\". The smallest is 187 m², and all have 4–5 bedrooms. The closest matches to \"snug\" and \"character\" are these:\n\n- **\"Cozy and charming\"**: a 4-bedroom villa in Old Town, Limassol, 260 m², at €985,000 [listing_1006]. It is newly built with contemporary design, a short walk from the beach, and has covered parking [listing_1006].\n- **\"Full of character\"**: a 4-bedroom villa in Finikoudes, Larnaca, 295 m², at €1,150,000 [listing_1015]. It has a pool and garden and is near the marina [listing_1015].\n- **Smallest option**: a 5-bedroom house in Strovolos, Nicosia, 187 m², at €390,000, with a pool, garden and parking [listing_1683]. Its description doesn't mention cosiness or character [listing_1683].\n\nThese descriptions come from the sellers. If you want a genuinely small home, these listings don't include one.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g030": {
+  "key": "d1b35dc0f3cef2241ad8a6fc1b76354b8b20f9f09c08e251ff2f6f4f842c9a3e",
+  "question": "a sleek contemporary flat",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1350",
+   "listing_153",
+   "listing_1423",
+   "listing_416",
+   "listing_1131"
+  ],
+  "answer": "All five listings describe themselves as \"newly built with contemporary design\":\n\n- **Lakatamia, Nicosia**: 2 bed / 1 bath, 82 m², balcony, parking, air conditioning. Offers over €150,000 [listing_1350].\n- **Strovolos, Nicosia**: 3 bed / 3 bath, 121 m², balcony, covered parking, air conditioning, family-friendly area with parks nearby. €195,000 [listing_1423].\n- **Pyla, Larnaca**: 3 bed / 3 bath, 103 m², private garden, balcony, air conditioning, a short walk from the beach. Offers over €200,000 [listing_153].\n- **Finikoudes, Larnaca**: 2 bed / 2 bath, 84 m², air conditioning, close to the marina. Offers over €285,000 [listing_416].\n- **Geroskipou, Paphos**: 3 bed / 3 bath, 132 m², covered parking, air conditioning, a short walk from the beach. Offers over €365,000 [listing_1131].\n\nThe listings don't describe the style in more detail than \"contemporary design,\" so I can't say which is the most \"sleek.\" Tell me your budget, area or bedroom count and I can narrow these down.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g032": {
+  "key": "02291c60afc6fda3a4139535ca232d26d1cd7db6c946592e429bac2270c61ff6",
+  "question": "I want to walk to the sand in the morning",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1659",
+   "listing_473",
+   "listing_1440",
+   "listing_27",
+   "listing_1346"
+  ],
+  "answer": "All five listings are marked as near the beach:\n\n- **Studio, Old Town, Limassol**: €110,000, 27 m², sea views, \"a short walk from the beach\" [listing_1659]\n- **Studio, Agios Tychonas, Limassol**: €115,000, 28 m², balcony, parking, A/C [listing_473]\n- **Studio, Mackenzie, Larnaca**: €70,000, 33 m², furnished, covered parking, \"a short walk from the beach\" [listing_1440]\n- **Studio, Pyla, Larnaca**: €85,000, 27 m², balcony, parking, A/C [listing_27]\n- **5-bedroom villa, Oroklini, Larnaca**: €1,075,000, 280 m², sea view, parking [listing_1346]\n\nNone of the listings give the actual walking distance to the beach. Ask the sellers to confirm it.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g034": {
+  "key": "d4c40cd099bde32832c8aa9357d1054411cb023819dadafb3667cad097d001ae",
+  "question": "somewhere to leave my two cars",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_458",
+   "listing_1800",
+   "listing_914",
+   "listing_191",
+   "listing_429"
+  ],
+  "answer": "None of the listings say how many parking spaces they include, so I can't confirm room for **two cars**. All five do offer parking, described as covered:\n\n- **Engomi, Nicosia**: €200000, 2 bed / 2 bath, 88 m² [listing_458]\n- **Kaimakli, Nicosia**: €150000, 2 bed / 1 bath, 100 m² [listing_1800]\n- **Deryneia, Famagusta**: €190000, 2 bed / 1 bath, 106 m² [listing_914]\n- **Strovolos, Nicosia**: €205000, 2 bed / 2 bath, 89 m² [listing_191]\n- **Aglantzia, Nicosia**: €225000, 2 bed / 2 bath, 105 m² [listing_429]\n\nAsk the sellers directly whether two spaces are available.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g035": {
+  "key": "24fefe9f63488739bc6d6a381492051ca6409a3fdd069a53b48103ffdd7122d1",
+  "question": "a place to grow tomatoes",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1695",
+   "listing_425",
+   "listing_1786",
+   "listing_1546",
+   "listing_1547"
+  ],
+  "answer": "All five listings include a garden, which could suit growing tomatoes:\n\n- **3-bedroom house, Protaras, Famagusta**: €465,000, 146 m², with a garden and pool [listing_1695].\n- **2-bedroom townhouse, Emba, Paphos**: €295,000, 144 m², with a private garden [listing_425].\n- **3-bedroom apartment, Mesa Geitonia, Limassol**: €330,000, 115 m², with a garden [listing_1786].\n- **1-bedroom apartment, Mesa Geitonia, Limassol**: €190,000, 73 m², with a garden [listing_1546].\n- **3-bedroom townhouse, Geroskipou, Paphos**: €360,000, 139 m², with a garden [listing_1547].\n\nThe listings don't give garden sizes, sun exposure or soil conditions. For the two apartments, they also don't say whether the garden is private or shared. Ask the sellers to confirm these details.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g037": {
+  "key": "952fb79419801f662a6dfbbbd9532b4c390763581d66d5466f1481011cc8da4f",
+  "question": "somewhere outside to have my morning coffee",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_425",
+   "listing_1265",
+   "listing_1541",
+   "listing_1525",
+   "listing_831"
+  ],
+  "answer": "All five listings have both a **garden and a balcony**:\n\n- **Emba, Paphos**: 2-bed townhouse, 144 m², private garden and balcony, €295,000 [listing_425]\n- **Aglantzia, Nicosia**: 4-bed house, 181 m², private garden and balcony, €305,000 [listing_1265]\n- **Protaras, Famagusta**: 2-bed townhouse, 118 m², private garden and balcony. It's the only one with **sea views** and is a short walk from the beach, €465,000 [listing_1541]\n- **Livadia, Larnaca**: 3-bed house, 186 m², private garden and balcony, €325,000 [listing_1525]\n- **Livadia, Larnaca**: 2-bed apartment, 83 m², private garden and balcony, €110,000 [listing_831]\n\nThe listings don't say which way the balconies or gardens face, so I can't tell you which ones get morning sun. You could ask the sellers.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g038": {
+  "key": "ec7403a5970bbf10fc9aadbff14fad72b8838e016e49e483a1d188d0544041b9",
+  "question": "calm neighbourhood house for a young family",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1147",
+   "listing_1174",
+   "listing_1388",
+   "listing_1537",
+   "listing_1115"
+  ],
+  "answer": "Two listings describe a calm neighbourhood:\n\n- **Agios Tychonas, Limassol**: 3 bed / 3 bath house, 176 m², €645,000 [listing_1174]. The seller calls it \"a peaceful, calm neighbourhood\" and \"a great family home,\" a short walk from the beach, with covered parking and air conditioning [listing_1174].\n- **Aradippou, Larnaca**: 2 bed / 2 bath house, 111 m², €180,000 [listing_1537]. The seller describes \"a peaceful, calm neighbourhood,\" with a private garden, balcony and air conditioning [listing_1537].\n\nOther family-oriented options (the seller does not mention calm):\n\n- **Emba, Paphos**: 4 bed / 4 bath house, 203 m², €345,000. Described as a \"family-friendly area with parks nearby,\" with garden, parking and furniture [listing_1147].\n- **Kato Paphos**: 3 bed / 3 bath house, 175 m², €475,000. Described as \"a great family home,\" with a garden, near the beach and marina [listing_1115].\n- **Chloraka, Paphos**: 5 bed / 5 bath house, 261 m², €745,000. Described as \"a great family home,\" with a pool and garden [listing_1388].\n\nThese descriptions come from the sellers. The listings don't give details about schools or nurseries.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g040": {
+  "key": "3840cebd7a3c85af5bb2c83c873dbf10b2126e659490cad10fcacf0f92abbcdd",
+  "question": "I have a boat and want to live close to it",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1927",
+   "listing_962",
+   "listing_72",
+   "listing_1017",
+   "listing_1925"
+  ],
+  "answer": "All five listings are in Limassol Marina and are described as close to the marina:\n\n- **3-bed house, €825,000**: 161 m², 3 bathrooms, sea views, covered parking, air conditioning, title deeds available [listing_1927]\n- **2-bed house, €1,030,000**: 124 m², furnished, covered parking, a short walk from the beach [listing_72]\n- **3-bed house, €1,135,000**: 146 m², pool, balcony, sea views, covered parking, a short walk from the beach [listing_962]\n- **3-bed villa, €1,400,000**: 205 m², private garden, sea views, air conditioning, recently renovated [listing_1017]\n- **4-bed penthouse, €1,455,000**: 177 m², newly built, pool, furnished, sea views, near the beach [listing_1925]\n\nNone of the listings gives exact distances to the marina or mentions boat berths or mooring, so I can't say which is closest or whether a berth is included. Ask the sellers about this directly.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g041": {
+  "key": "cf4177934f4a24a25a3444405d2c739882b4d125655feb5fb24eb2ace73af020",
+  "question": "something stylish for a professional who likes new designs",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1084",
+   "listing_1761",
+   "listing_598",
+   "listing_141",
+   "listing_565"
+  ],
+  "answer": "Several listings mention new or modern design:\n\n- **Studio in Engomi, Nicosia**: €70,000, 31 m², described as \"newly built with contemporary design\" [listing_1761]. It is furnished and has a balcony, parking and air conditioning [listing_1761].\n- **1-bedroom apartment in Protaras, Famagusta**: €165,000, 61 m², described as \"newly built with contemporary design\" [listing_141]. It has a pool, balcony, parking and air conditioning, and is near the beach [listing_141].\n- **Studio in Sotira, Famagusta**: €80,000, 32 m², with \"modern finishes throughout\" and \"high-end finishes\" [listing_1084]. It has a balcony, parking and air conditioning [listing_1084].\n- **2-bedroom house in Emba, Paphos**: €275,000, 125 m², described as \"newly built with contemporary design\" [listing_565]. It has a pool, garden, balcony, parking and air conditioning [listing_565].\n\nSellers wrote these descriptions. The listings have no photos or details showing whether a property is actually stylish. If you want a city base, the Engomi studio in Nicosia is the only one that is furnished as well as newly built [listing_1761].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g042": {
+  "key": "3c9073a6587175ab6b3da96b6f631a161c47fe94a1cec77ad580364261a3965b",
+  "question": "a prestigious home to impress guests",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_1721",
+   "listing_932",
+   "listing_574",
+   "listing_1323",
+   "listing_1817"
+  ],
+  "answer": "\"Prestigious\" is subjective. The listings only offer the sellers' own descriptions and the stated features, not an independent judgement. Based on those, these stand out:\n\n- **5-bedroom villa, Mesa Geitonia, Limassol**: €1,290,000, 5 bedrooms, 4 bathrooms, 295 m² [listing_1721]. It has a pool, garden, parking and air conditioning [listing_1721]. The seller calls it \"luxurious\" with \"premium quality and elegant design\" [listing_1721]. It is the highest-priced listing here.\n- **6-bedroom sea view villa, Finikoudes, Larnaca**: €765,000, 6 bedrooms, 5 bathrooms, 310 m² [listing_1817]. It has a garden, parking and sea views [listing_1817]. The seller describes it as \"exclusive, upmarket living\" [listing_1817]. It is the largest listing here, but it has no pool listed.\n- **3-bedroom sea view apartment, Chloraka, Paphos**: offers over €415,000, 3 bedrooms, 3 bathrooms, 130 m² [listing_932]. It has a pool, balcony, sea views and is near the beach [listing_932]. The seller says it was recently renovated with high-end finishes [listing_932].\n\nFor hosting guests, the two villas offer the most space, and only the Mesa Geitonia villa combines a pool with a garden [listing_1721].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g043": {
+  "key": "fda54f9a99562ea9c7380919972b8634d6155a9ea91da28cd9f22ddf99c8f531",
+  "question": "somewhere that stays cool in August",
+  "category": "semantic",
+  "listing_ids": [
+   "listing_861",
+   "listing_941",
+   "listing_320",
+   "listing_1332",
+   "listing_428"
+  ],
+  "answer": "The listings don't say how hot or cool any property gets in summer. They do mention features that may help, and **all five** list air conditioning:\n\n- **2-bed apartment, €465,000, 83 m²**: air conditioning, pool, sea view, short walk to the beach [listing_861]\n- **2-bed apartment, €480,000, 101 m²**: air conditioning, pool, short walk to the beach [listing_428]\n- **2-bed townhouse, €540,000, 135 m²**: air conditioning, pool, balcony, sea view, short walk to the beach [listing_941]\n- **3-bed apartment, €615,000, 102 m²**: air conditioning, near the beach, no pool listed [listing_1332]\n- **3-bed penthouse, €925,000, 164 m²**: air conditioning, balcony, near the beach, no pool listed [listing_320]\n\nThe listings don't give details like insulation, shading, or which way the property faces. You could ask the sellers about these.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g044": {
+  "key": "d2ef1b3ea68b8d4623027271933c015d8a7aac1f90e27d91d4011d199b4b0f96",
+  "question": "διαμέρισμα στη Λεμεσό μέχρι 200.000",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1796",
+   "listing_271",
+   "listing_881",
+   "listing_566",
+   "listing_1546"
+  ],
+  "answer": "Όλα τα διαμερίσματα στις καταχωρίσεις είναι στη Λεμεσό και κοστίζουν μέχρι €200.000:\n\n- **Mesa Geitonia**: €125.000, 1 υπνοδωμάτιο, 1 μπάνιο, 60 τ.μ., σκεπαστός χώρος στάθμευσης. Νεόδμητο [listing_1796]. Ο πωλητής ζητά προσφορές άνω των €125.000 [listing_1796].\n- **Kato Polemidia**: €145.000, 1 υπνοδωμάτιο, 1 μπάνιο, 73 τ.μ., μπαλκόνι, σκεπαστός χώρος στάθμευσης, κλιματισμός [listing_881]. Ο πωλητής ζητά προσφορές άνω των €145.000 [listing_881].\n- **Mesa Geitonia**: €150.000, 1 υπνοδωμάτιο, 1 μπάνιο, 59 τ.μ., μπαλκόνι, χώρος στάθμευσης, κλιματισμός. Κοντά σε σχολεία [listing_271].\n- **Mesa Geitonia**: €155.000, 1 υπνοδωμάτιο, 1 μπάνιο, 60 τ.μ., μπαλκόνι, χώρος στάθμευσης [listing_566].\n- **Mesa Geitonia**: €190.000 (συζητήσιμη), 1 υπνοδωμάτιο, 1 μπάνιο, 73 τ.μ., κήπος, μπαλκόνι, χώρος στάθμευσης, κλιματισμός, επιπλωμένο. Νεόδμητο [listing_1546].\n\nΌλα έχουν 1 υπνοδωμάτιο. Οι καταχωρίσεις δεν περιλαμβάνουν μεγαλύτερα διαμερίσματα.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g045": {
+  "key": "172b0a7e96055b09c782675d1d8f6e458fac68f2122bc8ebf80d1a2f9518c951",
+  "question": "βίλα με πισίνα στην Πάφο",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1522",
+   "listing_310",
+   "listing_651",
+   "listing_134",
+   "listing_1843"
+  ],
+  "answer": "Βίλες με πισίνα στην Πάφο:\n\n- **Peyia**, 6 υπν., 6 μπάνια, 371 τ.μ., €1195000. Έχει πάρκινγκ, κλιματισμό, είναι επιπλωμένη και κοντά στην παραλία [listing_1522].\n- **Peyia**, 3 υπν., 3 μπάνια, 200 τ.μ., €555000. Έχει μπαλκόνι, πάρκινγκ και είναι επιπλωμένη [listing_310].\n- **Peyia**, 5 υπν., 5 μπάνια, 258 τ.μ., €725000. Έχει πάρκινγκ, κλιματισμό, είναι επιπλωμένη και κοντά στην παραλία [listing_651].\n- **Tala**, 4 υπν., 4 μπάνια, 286 τ.μ., €825000. Έχει πάρκινγκ και κλιματισμό [listing_134].\n- **Peyia**, 4 υπν., 3 μπάνια, 276 τ.μ., €980000. Έχει κήπο, μπαλκόνι, είναι επιπλωμένη και κοντά στην παραλία [listing_1843].\n\nΗ πιο οικονομική είναι η βίλα των €555000 [listing_310].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g047": {
+  "key": "3fa3a4b3f7c6980721291ba7d7aacf53fe588b3dca366d44feea7978bea5d89b",
+  "question": "στούντιο στη Λάρνακα",
+  "category": "greek",
+  "listing_ids": [
+   "listing_496",
+   "listing_530",
+   "listing_1692",
+   "listing_1220",
+   "listing_1806"
+  ],
+  "answer": "Βρέθηκαν 5 στούντιο προς πώληση στη Λάρνακα:\n\n**Αραδίππου**\n- €45.000, 27 m², 1 μπάνιο, σκεπαστό στάθμευση, ήσυχος δρόμος, διαθέσιμοι τίτλοι ιδιοκτησίας [listing_496]\n- €45.000, 29 m², 1 μπάνιο, μπαλκόνι, κλιματισμός, ήσυχος δρόμος, διαθέσιμοι τίτλοι ιδιοκτησίας [listing_1220]\n- €75.000 (προσφορές άνω των €75.000), 33 m², 1 μπάνιο, μπαλκόνι, κλιματισμός [listing_530]\n\n**Μακένζι**\n- €75.000, 32 m², 1 μπάνιο, σκεπαστό στάθμευση, κλιματισμός, σε κοντινή απόσταση με τα πόδια από την παραλία [listing_1692]\n\n**Φοινικούδες**\n- €100.000 (προσφορές άνω των €100.000), 32 m², 1 μπάνιο, μπαλκόνι, σκεπαστό στάθμευση, κλιματισμός, κοντά σε παραλία και μαρίνα, ήσυχος δρόμος [listing_1806]\n\nΘέλετε να τα φιλτράρω με βάση τον προϋπολογισμό ή κάποιο χαρακτηριστικό;",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g051": {
+  "key": "48b26bcbe0972bf5949d0fa6c6452e2b0cd8cead269e58b54262092b7b63ea35",
+  "question": "οικογενειακό σπίτι με αυλή στη Λεμεσό",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1743",
+   "listing_694",
+   "listing_1436",
+   "listing_1648",
+   "listing_1825"
+  ],
+  "answer": "Και οι πέντε καταχωρίσεις είναι μονοκατοικίες στη Λεμεσό με κήπο. Για οικογένεια, οι μεγαλύτερες σε υπνοδωμάτια είναι:\n\n**5 υπνοδωμάτια**\n- **Old Town:** €735000, 5 μπάνια, 217 τ.μ. [listing_1743]\n  - Πισίνα, κήπος, στάθμευση, κλιματισμός [listing_1743]\n  - Ο πωλητής τη χαρακτηρίζει «ιδανική για οικογένειες, κοντά σε σχολεία» [listing_1743]\n- **Mesa Geitonia:** €755000, 5 μπάνια, 241 τ.μ. [listing_694]\n  - Κήπος, στάθμευση, κλιματισμός, επιπλωμένη [listing_694]\n  - Η τιμή αναφέρεται ως διαπραγματεύσιμη [listing_694]\n\n**3 υπνοδωμάτια**\n- **Mesa Geitonia:** €460000, 2 μπάνια, 156 τ.μ. [listing_1825]\n  - Κήπος, μπαλκόνι, στάθμευση, κλιματισμός [listing_1825]\n\n**2 υπνοδωμάτια (πιο μικρές για οικογένεια)**\n- **Germasogeia:** €485000, 117 τ.μ. [listing_1436]\n  - Πισίνα, κήπος, επιπλωμένη [listing_1436]\n  - Κοντά στην παραλία [listing_1436]\n- **Germasogeia:** €630000, 138 τ.μ. [listing_1648]\n  - Πισίνα, κήπος [listing_1648]\n  - Κοντά στην παραλία [listing_1648]\n  - Ο πωλητής την περιγράφει ως «ιδανική για οικογένειες» [listing_1648]\n\nΟι αναφορές σε «ιδανική για οικογένειες» και «κοντά σε σχολεία» είναι ισχυρισμοί των πωλητών. Δεν τις έχω επαληθεύσει.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g052": {
+  "key": "e0a3db407bf9abbc5cfc9a494fb97905e62a12c4c6ad1530a7deeee3ed47943c",
+  "question": "μοντέρνο διαμέρισμα με μπαλκόνι και πάρκινγκ",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1611",
+   "listing_1881",
+   "listing_815",
+   "listing_837",
+   "listing_327"
+  ],
+  "answer": "Όλα τα διαμερίσματα έχουν μπαλκόνι και πάρκινγκ. Καμία αγγελία όμως δεν τα περιγράφει ως «μοντέρνα». Το πιο κοντινό είναι ένα διαμέρισμα που αναφέρεται ως πρόσφατα ανακαινισμένο:\n\n- **Mackenzie, Λάρνακα:** €330,000, 2 υπνοδωμάτια, 1 μπάνιο, 101 τ.μ. Πρόσφατα ανακαινισμένο, με πισίνα και κλιματισμό [listing_815].\n\nΤα υπόλοιπα, όλα με μπαλκόνι και πάρκινγκ:\n\n- **Mackenzie, Λάρνακα:** €250,000, 3 υπνοδωμάτια, 104 τ.μ., θέα στη θάλασσα, «με πολύ χαρακτήρα» [listing_1881].\n- **Finikoudes, Λάρνακα:** €255,000, 2 υπνοδωμάτια, 92 τ.μ., κοντά στη μαρίνα [listing_327].\n- **Finikoudes, Λάρνακα:** €370,000, 2 υπνοδωμάτια, 96 τ.μ., πισίνα, θέα στη θάλασσα, κοντά στη μαρίνα [listing_837].\n- **Old Town, Λεμεσός:** €490,000, 3 υπνοδωμάτια, 123 τ.μ., κήπος, θέα στη θάλασσα [listing_1611].\n\nΓια το αν κάποιο είναι πραγματικά μοντέρνο, καλύτερα να ρωτήσετε τον πωλητή ή να δείτε φωτογραφίες.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g053": {
+  "key": "a654beb14d41470df5c04687a113686cbb6e92aeefc15c671c1ff4ce21e93c0a",
+  "question": "πολυτελής βίλα με θέα",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1242",
+   "listing_684",
+   "listing_1186",
+   "listing_1909",
+   "listing_1697"
+  ],
+  "answer": "**Βίλες που περιγράφονται ως «Πολυτελές ακίνητο» και έχουν θέα στη θάλασσα:**\n\n- **Old Town, Λεμεσός**: €860,000, 4 υπνοδωμάτια, 4 μπάνια, 234 τ.μ. Πρόσφατα ανακαινισμένη, με πισίνα, μπαλκόνι, χώρο στάθμευσης και κοντά στην παραλία [listing_1242].\n- **Agios Tychonas, Λεμεσός**: €1,175,000, 3 υπνοδωμάτια, 3 μπάνια, 238 τ.μ. Σύγχρονη κατασκευή, με πισίνα, κήπο, χώρο στάθμευσης και κλιματισμό [listing_684].\n- **Mackenzie, Λάρνακα**: €740,000, 4 υπνοδωμάτια, 3 μπάνια, 294 τ.μ. Επιπλωμένη, με πισίνα, σε πολύ ήσυχη περιοχή κοντά σε σχολεία και στην παραλία [listing_1186].\n\n**Άλλες βίλες με θέα στη θάλασσα** (δεν χαρακτηρίζονται ρητά ως πολυτελείς):\n\n- **Germasogeia, Λεμεσός**: €1,305,000, 4 υπνοδωμάτια, 251 τ.μ., με κήπο, χώρο στάθμευσης και κλιματισμό [listing_1909].\n- **Agios Tychonas, Λεμεσός**: €1,775,000, 5 υπνοδωμάτια, 280 τ.μ., με πισίνα, κήπο και χώρο στάθμευσης [listing_1697].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g054": {
+  "key": "8be953cc1597d344a304f7e65cb0dc63d3381d72e0909cd9a975f117d5b369f8",
+  "question": "σπίτι χωρίς πισίνα στην Πάφο μέχρι 400 χιλιάδες",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1139",
+   "listing_541",
+   "listing_1147",
+   "listing_1846",
+   "listing_118"
+  ],
+  "answer": "Και τα 5 σπίτια ταιριάζουν: όλα βρίσκονται στην Πάφο, κοστίζουν έως €400.000 και κανένα δεν αναφέρει πισίνα.\n\n- **Τάλα, 2 υπνοδωμάτια, €250.000**: 106 m², 2 μπάνια, κήπος, στεγασμένο πάρκινγκ, κλιματισμός, επιπλωμένο [listing_1139].\n- **Τάλα, 2 υπνοδωμάτια, €260.000**: 109 m², 2 μπάνια, κήπος, στεγασμένο πάρκινγκ, κλιματισμός, επιπλωμένο [listing_541].\n- **Έμπα, 2 υπνοδωμάτια, €285.000** (προσφορές άνω του ποσού): 128 m², 2 μπάνια, μπαλκόνι, κλιματισμός, ήσυχη τοποθεσία [listing_118].\n- **Έμπα, 4 υπνοδωμάτια, €345.000** (προσφορές άνω του ποσού): 203 m², 4 μπάνια, κήπος, μπαλκόνι, στεγασμένο πάρκινγκ, επιπλωμένο [listing_1147].\n- **Χλώρακα, 4 υπνοδωμάτια, €400.000**: 177 m², 4 μπάνια, πάρκινγκ, κλιματισμός, κοντά στη θάλασσα, νεόδμητο [listing_1846].\n\nΗ απουσία πισίνας προκύπτει μόνο από το ότι δεν αναφέρεται στις αγγελίες. Καλό είναι να το επιβεβαιώσετε με τον πωλητή.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g057": {
+  "key": "39a7988085c43da85f93a2c2b9b3626a536c5d96f09261800dd0a33ca006888b",
+  "question": "spiti me kipo sti larnaka mexri 300000",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1537",
+   "listing_1296",
+   "listing_1100",
+   "listing_1091",
+   "listing_796"
+  ],
+  "answer": "Όλα τα παρακάτω σπίτια στη Λάρνακα έχουν κήπο και τιμή έως €300.000:\n\n- **Aradippou**: 2 υπνοδωμάτια, 2 μπάνια, 111 τ.μ., με κήπο, μπαλκόνι και A/C. Τιμή €180.000 (\"Offers over €180,000\") [listing_1537].\n- **Livadia**: 2 υπνοδωμάτια, 2 μπάνια, 124 τ.μ., με πισίνα, κήπο, parking και A/C. Είναι επιπλωμένο. Τιμή €200.000 [listing_1091].\n- **Pyla**: 2 υπνοδωμάτια, 2 μπάνια, 111 τ.μ., με πισίνα, κήπο, parking και A/C. Τιμή €210.000 (\"Offers over €210,000\") [listing_1100].\n- **Aradippou**: 3 υπνοδωμάτια, 2 μπάνια, 140 τ.μ., με πισίνα, κήπο, σκεπαστό parking και A/C. Τιμή €230.000 [listing_796].\n- **Pyla**: 3 υπνοδωμάτια, 3 μπάνια, 156 τ.μ., με πισίνα, κήπο, parking και A/C. Είναι επιπλωμένο και κοντά στη θάλασσα. Τιμή €290.000 [listing_1296].\n\nΣημείωση: Οι αγγελίες [listing_1537] και [listing_1100] ζητούν προσφορές πάνω από την αναγραφόμενη τιμή. Η τελική τιμή μπορεί λοιπόν να είναι υψηλότερη.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g059": {
+  "key": "f2cde0742364081213405f243cebb81e3326e980e70680363843fd451a4b59c1",
+  "question": "vila me pisina konta sti thalassa",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1900",
+   "listing_952",
+   "listing_705",
+   "listing_771",
+   "listing_1160"
+  ],
+  "answer": "Όλες οι παρακάτω βίλες έχουν πισίνα και είναι κοντά στη θάλασσα:\n\n- **Chloraka, Paphos**: 4 υπνοδωμάτια, 283 m², €1080000, με θέα θάλασσα [listing_1900]\n- **Chloraka, Paphos**: 6 υπνοδωμάτια, 326 m², €940000, καινούργια κατασκευή [listing_952]\n- **Geroskipou, Paphos**: 3 υπνοδωμάτια, 186 m², €805000, επιπλωμένη, καινούργια κατασκευή [listing_705]\n- **Old Town, Limassol**: 4 υπνοδωμάτια, 226 m², €1225000, με κήπο [listing_771]\n- **Geroskipou, Paphos**: 4 υπνοδωμάτια, 280 m², €1050000, επιπλωμένη [listing_1160]\n\nΗ πιο οικονομική είναι αυτή στη Geroskipou [listing_705].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g062": {
+  "key": "992ce4c8bb917270bebeeafd25079bc6fe03e7031dea5159d543c7924999c9a7",
+  "question": "appartment in Larnka with parkin",
+  "category": "typos",
+  "listing_ids": [
+   "listing_1672",
+   "listing_398",
+   "listing_1172",
+   "listing_56",
+   "listing_1065"
+  ],
+  "answer": "All five listings are apartments in Larnaca with parking:\n\n- **Livadia**: 3 bed, 3 bath, 115 m², €205,000, with a balcony [listing_1672]\n- **Oroklini**: 2 bed, 2 bath, 77 m², €170,000, covered parking, furnished, near the beach, title deeds available [listing_398]\n- **Finikoudes**: 1 bed, 1 bath, 70 m², offers over €210,000, covered parking, air conditioning, renovated, near the beach [listing_1172]\n- **Mackenzie**: 3 bed, 3 bath, 130 m², offers over €385,000, covered parking, furnished, near the beach [listing_56]\n- **Mackenzie**: 1 bed, 1 bath, 56 m², €140,000, covered parking, near the beach [listing_1065]\n\nThe cheapest is the Mackenzie 1-bedroom at €140,000 [listing_1065].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g063": {
+  "key": "cb5b46ee4e72c6db811e75d5e1cb6da11274774558e4c86bb4b3b4d4791ee49d",
+  "question": "3 bedrom hous in Pafos under 350k",
+  "category": "typos",
+  "listing_ids": [
+   "listing_161",
+   "listing_417",
+   "listing_1311",
+   "listing_758",
+   "listing_1039"
+  ],
+  "answer": "Here are 3-bedroom houses in Paphos priced under €350,000:\n\n- **Geroskipou, €300,000**: 3 bed, 3 bath, 151 m², with garden, balcony, covered parking and air conditioning [listing_1039].\n- **Emba, €315,000**: 3 bed, 3 bath, 153 m², with balcony, covered parking and air conditioning. It is on a quiet residential street close to schools [listing_417].\n- **Peyia, €335,000**: 3 bed, 3 bath, 144 m², with garden, parking and air conditioning. It is furnished and near the beach, and the price is listed as negotiable [listing_758].\n- **Emba, €335,000**: 3 bed, 3 bath, 163 m², with parking and air conditioning. The seller asks for \"offers over €335,000,\" so the final price may be higher [listing_161].\n\nJust at your limit, there is a 3-bedroom house in **Tala for €350,000**. It has 2 bathrooms, 174 m², a private garden and air conditioning, has been recently renovated, and has title deeds available [listing_1311].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g065": {
+  "key": "2fe9b0f69c89ac3ff71f61e4b565498d6ac4eaaf770a1c6d26a1981bb8de193a",
+  "question": "penthous with see veiw",
+  "category": "typos",
+  "listing_ids": [
+   "listing_1469",
+   "listing_418",
+   "listing_1328",
+   "listing_1778",
+   "listing_600"
+  ],
+  "answer": "All five listings are sea view penthouses:\n\n**Limassol**\n- **Old Town:** 4 bedrooms, 4 bathrooms, 220 m², €1275000. Balcony, parking, air conditioning, furnished, near the beach [listing_1469].\n- **Old Town:** 2 bedrooms, 1 bathroom, 155 m², €850000. Balcony, parking, near the beach [listing_418].\n\n**Paphos**\n- **Geroskipou:** 2 bedrooms, 2 bathrooms, 151 m², €480000. Balcony, air conditioning [listing_1328].\n- **Kato Paphos:** 3 bedrooms, 3 bathrooms, 171 m², €700000. Balcony, parking, air conditioning, near the marina [listing_1778].\n\n**Famagusta**\n- **Protaras:** 4 bedrooms, 4 bathrooms, 226 m², €790000. Balcony, parking, air conditioning, near the beach [listing_600].\n\nWould you like me to narrow these down by budget, location or number of bedrooms?",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g068": {
+  "key": "3b7a8f71a69f52f3b55b66a2a3d18376b9cf5d16800269a7ef6ecc5889d8176c",
+  "question": "townhose wth balkony",
+  "category": "typos",
+  "listing_ids": [
+   "listing_1033",
+   "listing_1422",
+   "listing_425",
+   "listing_1155",
+   "listing_364"
+  ],
+  "answer": "All five listed townhouses have a balcony:\n\n- **Aglantzia, Nicosia**: 3 bed / 3 bath, 166 m², parking, €335,000 [listing_1033]\n- **Mackenzie, Larnaca**: 4 bed / 4 bath, 203 m², parking, air conditioning, near beach, €525,000 [listing_1422]\n- **Emba, Paphos**: 2 bed / 1 bath, 144 m², garden, air conditioning, €295,000 [listing_425]\n- **Finikoudes, Larnaca**: 3 bed / 3 bath, 151 m², garden, air conditioning, €400,000 [listing_1155]\n- **Protaras, Famagusta**: 3 bed / 2 bath, 132 m², garden, parking, air conditioning, sea view, near beach, €480,000 [listing_364]\n\nTell me your budget or preferred area and I can narrow these down.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g071": {
+  "key": "f65f934f68a91efe6636613192e1aae9bfb6a239f73e89f2606a2967d2bcc7d8",
+  "question": "furnishd 1 bed flat larnaca",
+  "category": "typos",
+  "listing_ids": [
+   "listing_1080",
+   "listing_1530",
+   "listing_1321",
+   "listing_760",
+   "listing_556"
+  ],
+  "answer": "Here are the furnished 1-bedroom apartments in Larnaca:\n\n- **Mackenzie**: €115,000, 59 m², 1 bathroom. It has a balcony, covered parking and air conditioning [listing_1321].\n- **Aradippou**: €120,000, 71 m², 1 bathroom. It has covered parking and air conditioning [listing_1080].\n- **Oroklini**: €215,000, 75 m², 1 bathroom. It has a pool, parking and air conditioning, and is near the beach. The seller says the price is negotiable [listing_1530].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g072": {
+  "key": "4e90a97a2a55bbeba41de9c8bb1f778550df88bbb325dfe9c4e0a1c7fc90af2e",
+  "question": "luxry apartmnt marina limassol",
+  "category": "typos",
+  "listing_ids": [
+   "listing_1716",
+   "listing_475",
+   "listing_966",
+   "listing_37",
+   "listing_464"
+  ],
+  "answer": "No listing is described as \"luxury.\" Here are the 5 apartments for sale in Limassol Marina, Limassol:\n\n- **€455,000**: 1 bed, 1 bath, 63 m², with sea views, balcony, covered parking and air conditioning [listing_1716].\n- **€470,000**: 1 bed, 1 bath, 62 m², with modern finishes, a quiet location, sea view, balcony, covered parking and air conditioning. It is a short walk from the beach [listing_475].\n- **€690,000**: 1 bed, 1 bath, 71 m², with balcony, covered parking and air conditioning. Title deeds are available, and it is a short walk from the beach [listing_966].\n- **€460,000**: 1 bed, 1 bath, 73 m², \"recently renovated to a high standard,\" with balcony, parking and air conditioning. The seller asks for offers over €460,000 [listing_37].\n- **€320,000**: 1 bed, 1 bath, 60 m², furnished, with balcony and air conditioning. It is near the sea [listing_464].\n\nFor high-end finishes, look first at the modern finishes in [listing_475] and the high-standard renovation in [listing_37]. All 5 are 1-bedroom apartments. The listings include nothing larger.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g073": {
+  "key": "21ec70b51866d9eefe33823c5ce0e62816701e901f73f690de045d485cdf488e",
+  "question": "i ned a house wit a pool n garden protaras",
+  "category": "typos",
+  "listing_ids": [
+   "listing_1606",
+   "listing_1069",
+   "listing_794",
+   "listing_863",
+   "listing_876"
+  ],
+  "answer": "All five houses in Protaras list both a pool and a garden:\n\n- **€435,000**: 4 bed, 4 bath, 161 m², near the beach [listing_876]. The description mentions the garden but not the pool, so confirm the pool with the seller [listing_876].\n- **€440,000**: 3 bed, 3 bath, 135 m², furnished, near the beach [listing_1606]\n- **€500,000** (\"offers over\"): 4 bed, 3 bath, 182 m², furnished [listing_794]\n- **€755,000**: 5 bed, 5 bath, 246 m², furnished, sea views, title deeds available [listing_1069]\n- **€760,000**: 5 bed, 5 bath, 240 m², short walk to the beach [listing_863]. The description mentions the pool but not the garden, so confirm the garden with the seller [listing_863].\n\nTell me your budget or how many bedrooms you need, and I can narrow these down.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g074": {
+  "key": "088eb261dd87d714d7a92791e273df4d65c49cd8113eee265d7877380100ef7c",
+  "question": "3-bed near Limassol marina under 400k with a garden",
+  "category": "no_answer",
+  "listing_ids": [],
+  "answer": "I found no listing that matches.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g075": {
+  "key": "93599d8a5d545a332b9f0ea2dfd83af060269a6644202611fbe6cfd37411772f",
+  "question": "quiet villa in Paphos with a pool under 700k",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1178",
+   "listing_352",
+   "listing_1272",
+   "listing_1717",
+   "listing_875"
+  ],
+  "answer": "All five listed villas are in Paphos, have a pool and are priced under €700,000. Only one is described as quiet:\n\n- **5-bedroom villa in Chloraka**: €685000, 5 bedrooms, 5 bathrooms, 311 m² [listing_1178]. The seller describes it as peaceful with a \"very quiet location\" [listing_1178]. It also has a garden, parking, sea views and title deeds available [listing_1178].\n\nThe other villas have pools and are under €700k, but their listings don't say whether the area is quiet:\n\n- 4-bedroom villa in Tala: €675000, 270 m², in a family-friendly area with parks nearby [listing_352]\n- 4-bedroom villa in Chloraka: €615000, 228 m² [listing_1717]\n- 3-bedroom villa in Chloraka: €560000, 210 m², a short walk from the beach [listing_875]\n- 3-bedroom villa in Geroskipou: €450000, 179 m² [listing_1272]",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g076": {
+  "key": "0b3a54ad8133006c993a454330cdb2519df000016e872c93534a8387ef3d6f35",
+  "question": "modern 2 bed apartment in Larnaca with balcony and parking under 250k",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1518",
+   "listing_1820",
+   "listing_1355",
+   "listing_1722",
+   "listing_1386"
+  ],
+  "answer": "Three 2-bedroom apartments in Larnaca have a balcony and parking and are priced under €250,000. None of the listings describes itself as \"modern.\" The closest match is the Mackenzie apartment, described as recently renovated.\n\n- **Mackenzie**: €160,000, 2 bed / 1 bath, 79 m², balcony, covered parking, air conditioning. Described as \"recently renovated to a high standard.\" [listing_1820]\n- **Aradippou**: €195,000, 2 bed / 2 bath, 105 m², balcony, covered parking, air conditioning, furnished. [listing_1722]\n- **Pyla**: €215,000, 2 bed / 2 bath, 105 m², balcony, covered parking, air conditioning, furnished. Described as a short walk from the beach. [listing_1386]\n\nAll three ask for \"offers over\" the listed price, so the final price may be higher [listing_1820][listing_1722][listing_1386].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g077": {
+  "key": "f842cf987cd60884cde2dc16c1f5d70771103d2b87cd7eee2c979965afa729b2",
+  "question": "family house with 4 bedrooms, garden and parking, max 500k",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1683",
+   "listing_1251",
+   "listing_1491",
+   "listing_703",
+   "listing_983"
+  ],
+  "answer": "Three listings have 4 bedrooms, a garden and parking, all under €500,000:\n\n- **Latsia, Nicosia**: €270000, 4 bedrooms, 4 bathrooms, 211 m², furnished. Described as \"a great family home\" with title deeds available [listing_983].\n- **Aglantzia, Nicosia**: €300000, 4 bedrooms, 4 bathrooms, 199 m², furnished, with air conditioning. The seller asks for offers over €300,000 [listing_1251].\n- **Deryneia, Famagusta**: €345000, 4 bedrooms, 3 bathrooms, 187 m², with pool, balcony and air conditioning [listing_1491]. Parking appears in its features list, but the description does not mention it, so confirm with the seller [listing_1491].\n\nIf you would consider 5 bedrooms, two more fit your budget: Strovolos at €390000 [listing_1683] and Livadia at €410000 [listing_703].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g078": {
+  "key": "f5a836bdea35caac83f049b80f761869a3a87ffde5dfaddbc0744421a0f90037",
+  "question": "villa without a pool in Larnaca",
+  "category": "multi",
+  "listing_ids": [
+   "listing_380",
+   "listing_1181",
+   "listing_1071",
+   "listing_536",
+   "listing_1817"
+  ],
+  "answer": "None of these Larnaca villas lists a pool in its features. The listings don't explicitly say \"no pool,\" so please confirm with the seller.\n\n- **Pyla:** 6 bedrooms, 6 bathrooms, 389 m², €1,200,000. It has a garden, parking, air conditioning and sea views, near the beach [listing_380].\n- **Finikoudes:** 3 bedrooms, 3 bathrooms, 220 m², €800,000. It has a garden, balcony and air conditioning, near the beach and marina [listing_1181].\n- **Mackenzie:** 3 bedrooms, 3 bathrooms, 215 m², €630,000. It has a balcony, air conditioning and sea views, near the beach [listing_1071].\n- **Finikoudes:** 3 bedrooms, 3 bathrooms, 232 m², €720,000. It has air conditioning and sea views, near the marina [listing_536].\n- **Finikoudes:** 6 bedrooms, 5 bathrooms, 310 m², €765,000. It has a garden, parking and sea views, and title deeds are available [listing_1817].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g081": {
+  "key": "32665100f8837ceeeb279b064b038a8bdda911e8b2f60ceb689dc0fa1c5e2fab",
+  "question": "cosy townhouse with a garden under 350k",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1282",
+   "listing_1120",
+   "listing_91",
+   "listing_1756",
+   "listing_1345"
+  ],
+  "answer": "All five listings are townhouses with a garden priced under €350,000. Only one is described by its seller as \"cosy\":\n\n- **Kaimakli, Nicosia**: €325,000, 4 bed / 4 bath, 207 m², private garden and air conditioning. The seller calls it \"a cozy and charming home\" [listing_91].\n\nThe others don't use the word \"cosy,\" but their sellers describe quiet settings:\n\n- **Tala, Paphos**: €295,000, 3 bed / 3 bath, 142 m², garden, parking, A/C, on a quiet residential street [listing_1120].\n- **Sotira, Famagusta**: €325,000 (negotiable), 4 bed / 4 bath, 178 m², garden, parking, A/C, furnished, in a very quiet location [listing_1756].\n- **Mackenzie, Larnaca**: €340,000, 4 bed / 3 bath, 174 m², garden, parking, A/C, furnished [listing_1345].\n- **Sotira, Famagusta**: listed at €345,000 but asking \"offers over €345,000,\" so the final price may exceed your budget. 3 bed / 3 bath, 157 m², private garden, furnished, newly built, in a peaceful, calm neighbourhood [listing_1282].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g083": {
+  "key": "145250c0b37eda9570800207c4fd52a64ae8645fd9c934fd51bccbfa161789ef",
+  "question": "studio or 1 bed flat near the beach under 160k",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1794",
+   "listing_1692",
+   "listing_764",
+   "listing_240",
+   "listing_722"
+  ],
+  "answer": "All five matching listings are studios near the beach. None are 1-bedroom flats.\n\n- **Oroklini, Larnaca**: €60000, 28 m², furnished, recently renovated, covered parking, air conditioning [listing_1794]\n- **Mackenzie, Larnaca**: €75000, 32 m², covered parking, air conditioning [listing_1692]\n- **Geroskipou, Paphos**: €75000, 30 m², covered parking, air conditioning [listing_240]\n- **Germasogeia, Limassol**: €105000, 28 m², swimming pool, sea view, recently renovated, air conditioning [listing_722]\n- **Protaras, Famagusta**: €145000, 32 m², balcony, covered parking, air conditioning, title deeds available [listing_764]",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g084": {
+  "key": "bfaaa618af96eea294f5d892cc80afe44ecce60c91df001fcae554d3241b4d01",
+  "question": "apartment in Nicosia with parking and AC, up to 180000, for a student",
+  "category": "multi",
+  "listing_ids": [
+   "listing_1103",
+   "listing_1344",
+   "listing_1804",
+   "listing_1350",
+   "listing_673"
+  ],
+  "answer": "All five listings are apartments in Nicosia with parking and air conditioning, priced at or under €180,000:\n\n- **Latsia, 1 bed / 1 bath, 55 m², €95,000.** It is the lowest price, with balcony and covered parking [listing_1344]. Air conditioning appears in its features list but not in its description [listing_1344].\n- **Latsia, 1 bed / 1 bath, 75 m², offers over €130,000.** It has a private garden and balcony, and was recently renovated [listing_1804].\n- **Lakatamia, 2 bed / 1 bath, 82 m², offers over €150,000.** It is newly built, with a balcony [listing_1350].\n- **Engomi, 2 bed / 1 bath, 83 m², offers over €160,000.** It has a balcony and covered parking [listing_673].\n- **Engomi, 1 bed / 1 bath, 62 m², €170,000.** It has a swimming pool, balcony and covered parking [listing_1103].\n\nNone of the listings mentions students, universities or public transport, so I can't say which is best located for a student. Two listings say they are close to schools [listing_1103][listing_1344], but schools are not the same as universities. Three are \"offers over\" prices, so the final price may be higher [listing_1804][listing_1350][listing_673].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g086": {
+  "key": "c9ac1c5e3eb23cecdc1549a965d05f0d96afa09cbcbb0ce6f2a8e087093d2a79",
+  "question": "castle in Nicosia under 1000 euros",
+  "category": "no_answer",
+  "listing_ids": [],
+  "answer": "I found no listing that matches.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g089": {
+  "key": "3782563f08f8cdfce90d64c870784626a5959ff2656685eb4f39e10baacb6970",
+  "question": "villa in Limassol for 20,000",
+  "category": "no_answer",
+  "listing_ids": [],
+  "answer": "I found no listing that matches.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g091": {
+  "key": "f2f9016a0eeaba62a3ff9082406baf792b12ed107b2abd7b1a9b80e194a5a515",
+  "question": "studio with 5 bedrooms",
+  "category": "no_answer",
+  "listing_ids": [],
+  "answer": "A studio usually has no separate bedrooms, so a 5-bedroom studio is unlikely to exist. Are you looking for a studio, or for a larger property (such as a house or villa) with 5 bedrooms?",
+  "asked_for_budget": true,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g092": {
+  "key": "fdeeef0a80e750db594bbb50db6a99d98d5d38ae11295c2623e30f94b2317015",
+  "question": "office space in Larnaca",
+  "category": "no_answer",
+  "listing_ids": [
+   "listing_1794",
+   "listing_1924",
+   "listing_27",
+   "listing_150",
+   "listing_1134"
+  ],
+  "answer": "**There are no office spaces in these listings.** All the listings in Larnaca are residential:\n\n- Studio in Oroklini, €60000, 28 m² [listing_1794]\n- Studio in Livadia, €40000, 24 m² [listing_1924]\n- Studio in Pyla, €85000, 27 m² [listing_27]\n- Studio in Pyla, €85000, 29 m² [listing_150]\n- 4-bedroom penthouse in Mackenzie, €600000, 206 m² [listing_1134]\n\nNone of the listings mention commercial or office use.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g095": {
+  "key": "498a3eb4031696e98befefc7264a5d2203a4a09664d9188e2bd61c13c9c0f25f",
+  "question": "penthouse in Paphos under 40k",
+  "category": "no_answer",
+  "listing_ids": [],
+  "answer": "I found no listing that matches.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g097": {
+  "key": "edafd24d6b21d2298103f9c26731a55671d15844e58304755db6e622241aa51e",
+  "question": "διαμέρισμα με δύο υπνοδωμάτια στη Λάρνακα κάτω από 220.000",
+  "category": "greek",
+  "listing_ids": [
+   "listing_289",
+   "listing_398",
+   "listing_304",
+   "listing_546",
+   "listing_1484"
+  ],
+  "answer": "Βρέθηκαν 5 διαμερίσματα με δύο υπνοδωμάτια στη Λάρνακα κάτω από 220.000 €:\n\n- **Λιβάδια – 135.000 €**: 88 m², 1 μπάνιο, μπαλκόνι, πάρκινγκ, κλιματισμός. Νεόδμητο με σύγχρονο σχεδιασμό, τιμή συζητήσιμη [listing_304].\n- **Λιβάδια – 140.000 €**: 80 m², 2 μπάνια, πισίνα, μπαλκόνι, στεγασμένο πάρκινγκ, κλιματισμός. Υψηλών προδιαγραφών φινιρίσματα [listing_1484].\n- **Ορόκλινη – 170.000 €**: 77 m², 2 μπάνια, επιπλωμένο, στεγασμένο πάρκινγκ, μπαλκόνι, κοντά στην παραλία. Διαθέσιμοι τίτλοι ιδιοκτησίας [listing_398].\n- **Λιβάδια – 185.000 €**: 105 m², 2 μπάνια, μπαλκόνι, πάρκινγκ, κλιματισμός [listing_546].\n- **Πύλα – 190.000 €**: 99 m², 2 μπάνια, μπαλκόνι, πάρκινγκ. Πρόσφατα ανακαινισμένο, τιμή συζητήσιμη [listing_289].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g099": {
+  "key": "cdff9c46e1ec1620e10a261a93ea04bd9b795c1f00cf284df1193ef74c05e8cb",
+  "question": "σπίτι με κλιματισμό και χώρο στάθμευσης στη Λεμεσό",
+  "category": "greek",
+  "listing_ids": [
+   "listing_1743",
+   "listing_183",
+   "listing_1648",
+   "listing_53",
+   "listing_1927"
+  ],
+  "answer": "Και τα πέντε σπίτια έχουν κλιματισμό και χώρο στάθμευσης στη Λεμεσό:\n\n- **Kato Polemidia**: 3 υπνοδωμάτια, 3 μπάνια, 152 τ.μ., €435,000 [listing_53]\n- **Germasogeia**: 2 υπνοδωμάτια, 2 μπάνια, 138 τ.μ., €630,000. Έχει επίσης πισίνα, κήπο και είναι κοντά στην παραλία [listing_1648]\n- **Germasogeia**: 5 υπνοδωμάτια, 4 μπάνια, 214 τ.μ., €725,000. Έχει επίσης κήπο και είναι επιπλωμένο [listing_183]\n- **Old Town**: 5 υπνοδωμάτια, 5 μπάνια, 217 τ.μ., €735,000. Έχει επίσης πισίνα και κήπο [listing_1743]\n- **Limassol Marina**: 3 υπνοδωμάτια, 3 μπάνια, 161 τ.μ., €825,000. Έχει θέα θάλασσα, είναι κοντά στη μαρίνα και διαθέτει τίτλους ιδιοκτησίας [listing_1927]\n\nΣε τρεις αγγελίες ο πωλητής ζητά «προσφορές άνω» της αναγραφόμενης τιμής [listing_1648][listing_183][listing_1743].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g100": {
+  "key": "10c29cf95a634722728d8ac79deb5a1deb2f9a3bec868078c50e34f62837e566",
+  "question": "ζεστό στούντιο για φοιτητή",
+  "category": "greek",
+  "listing_ids": [
+   "listing_172",
+   "listing_598",
+   "listing_1754",
+   "listing_1924",
+   "listing_813"
+  ],
+  "answer": "Οι αγγελίες δεν αναφέρουν θέρμανση ούτε καταλληλότητα για φοιτητές. Μόνο μία περιγράφεται ως «ζεστή»:\n\n- **Protaras, Famagusta**: €100000, 27 m², με μπαλκόνι, θέα στη θάλασσα και κοντά στην παραλία [listing_813]. Ο πωλητής το περιγράφει «Warm, welcoming and full of character» [listing_813]. Αυτή είναι η περιγραφή του πωλητή, όχι επιβεβαιωμένο χαρακτηριστικό.\n\nΌλα τα στούντιο έχουν κλιματισμό. Αν ψάχνετε χαμηλότερη τιμή, υπάρχουν αυτά:\n\n- **Livadia, Larnaca**: €40000, 24 m², επιπλωμένο, με στεγασμένο πάρκινγκ [listing_1924].\n- **Emba, Paphos**: €50000, 28 m², επιπλωμένο, με στεγασμένο πάρκινγκ [listing_598].\n- **Emba, Paphos**: €70000, 29 m², με στεγασμένο πάρκινγκ [listing_1754].\n- **Emba, Paphos**: €90000, 33 m², με πισίνα, σε «πολύ ήσυχη τοποθεσία» σύμφωνα με τον πωλητή [listing_172].\n\nΟι αγγελίες δεν δίνουν πληροφορίες για απόσταση από πανεπιστήμια.",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ },
+ "g101": {
+  "key": "197b95d66917045487f217d918c29f8c0d19221c5cffbfe9c6724d794b485136",
+  "question": "μεζονέτα στη Λευκωσία με κήπο",
+  "category": "greek",
+  "listing_ids": [
+   "listing_647",
+   "listing_1557",
+   "listing_1202",
+   "listing_1956",
+   "listing_639"
+  ],
+  "answer": "Όλες οι παρακάτω μεζονέτες στη Λευκωσία διαθέτουν κήπο:\n\n- **Lakatamia**: 3 υπνοδωμάτια, 3 μπάνια, 148 τ.μ., €320,000. Έχει χώρο στάθμευσης και κλιματισμό, είναι επιπλωμένη και βρίσκεται κοντά σε σχολεία [listing_647].\n- **Strovolos**: 3 υπνοδωμάτια, 3 μπάνια, 155 τ.μ., €295,000 (διαπραγματεύσιμη). Έχει μπαλκόνι και χώρο στάθμευσης και βρίσκεται κοντά σε σχολεία [listing_1557].\n- **Latsia**: 4 υπνοδωμάτια, 4 μπάνια, 168 τ.μ., €260,000. Έχει μπαλκόνι και μοντέρνα φινιρίσματα [listing_1202].\n- **Strovolos**: 2 υπνοδωμάτια, 2 μπάνια, 118 τ.μ., €280,000. Έχει στεγασμένο χώρο στάθμευσης και κλιματισμό και βρίσκεται κοντά σε σχολεία [listing_1956].\n- **Latsia**: 4 υπνοδωμάτια, 4 μπάνια, 202 τ.μ., €310,000. Βρίσκεται σε ήσυχη γειτονιά [listing_639].",
+  "asked_for_budget": false,
+  "layer1_ok": true,
+  "unknown_ids": [],
+  "unknown_numbers": []
+ }
+}
