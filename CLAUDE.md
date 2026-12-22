@@ -15,7 +15,6 @@ Never run `git commit` without first:
 
 If I can't answer a checkpoint question, do not commit. Re-explain with an analogy or a
 smaller experiment. Use the commit message given in the plan for each step.
-After each step, remind me to write 3-5 sentences in `docs/learning-log.md`.
 
 ## Stack
 
@@ -34,7 +33,7 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 ## Layout
 
 - `src/cyprus_rag/` application code, `tests/` pytest, `data/` datasets,
-  `evals/` golden set and results (`evals/results/`), `docs/` spec, learning log, analysis
+  `evals/` golden set and results (`evals/results/`), `docs/` spec, analysis
 
 ## Rules for this project
 
