@@ -64,4 +64,5 @@ with `[listing_id]` citations -> code validation of citations and numbers.
 - [x] Step 15: answer-quality evals
 - [x] Step 16: experiments (ablations)
 - [x] Step 17: failure analysis
-- [ ] Step 18: CI regression gate (optional, next)
+- [x] Step 18: regression tests in CI
+- [ ] Step 19: write it up (next)
