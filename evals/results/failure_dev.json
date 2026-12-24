@@ -1,0 +1,247 @@
+[
+ {
+  "id": "g072",
+  "category": "typos",
+  "kind": "ranking miss",
+  "question": "luxry apartmnt marina limassol",
+  "relevant": 1,
+  "pool": 22,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "luxury"
+  ],
+  "capped": 0.0,
+  "P@5": 0.0
+ },
+ {
+  "id": "g042",
+  "category": "semantic",
+  "kind": "ranking miss",
+  "question": "a prestigious home to impress guests",
+  "relevant": 209,
+  "pool": 2000,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "luxury"
+  ],
+  "capped": 0.1,
+  "P@5": 0.0
+ },
+ {
+  "id": "g038",
+  "category": "semantic",
+  "kind": "filter too strict",
+  "question": "calm neighbourhood house for a young family",
+  "relevant": 39,
+  "pool": 237,
+  "relevant_outside_pool": 26,
+  "missing": [],
+  "vibes": [
+   "quiet",
+   "family_friendly"
+  ],
+  "capped": 0.2,
+  "P@5": 0.2
+ },
+ {
+  "id": "g041",
+  "category": "semantic",
+  "kind": "filter missing",
+  "question": "something stylish for a professional who likes new designs",
+  "relevant": 259,
+  "pool": 2000,
+  "relevant_outside_pool": 0,
+  "missing": [
+   "type"
+  ],
+  "vibes": [
+   "modern"
+  ],
+  "capped": 0.2,
+  "P@5": 0.2
+ },
+ {
+  "id": "g076",
+  "category": "multi",
+  "kind": "filter missing",
+  "question": "modern 2 bed apartment in Larnaca with balcony and parking under 250k",
+  "relevant": 10,
+  "pool": 45,
+  "relevant_outside_pool": 0,
+  "missing": [
+   "max_bedrooms"
+  ],
+  "vibes": [
+   "modern"
+  ],
+  "capped": 0.2,
+  "P@5": 0.4
+ },
+ {
+  "id": "g052",
+  "category": "greek",
+  "kind": "ranking miss",
+  "question": "μοντέρνο διαμέρισμα με μπαλκόνι και πάρκινγκ",
+  "relevant": 182,
+  "pool": 525,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "modern"
+  ],
+  "capped": 0.3,
+  "P@5": 0.2
+ },
+ {
+  "id": "g100",
+  "category": "greek",
+  "kind": "ranking miss",
+  "question": "ζεστό στούντιο για φοιτητή",
+  "relevant": 14,
+  "pool": 148,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "cozy"
+  ],
+  "capped": 0.3,
+  "P@5": 0.2
+ },
+ {
+  "id": "g029",
+  "category": "semantic",
+  "kind": "ranking miss",
+  "question": "a snug little home with character",
+  "relevant": 289,
+  "pool": 2000,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "cozy"
+  ],
+  "capped": 0.4,
+  "P@5": 0.4
+ },
+ {
+  "id": "g051",
+  "category": "greek",
+  "kind": "ranking miss",
+  "question": "οικογενειακό σπίτι με αυλή στη Λεμεσό",
+  "relevant": 10,
+  "pool": 34,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "family_friendly"
+  ],
+  "capped": 0.5,
+  "P@5": 0.4
+ },
+ {
+  "id": "g081",
+  "category": "multi",
+  "kind": "ranking miss",
+  "question": "cosy townhouse with a garden under 350k",
+  "relevant": 6,
+  "pool": 55,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "cozy"
+  ],
+  "capped": 0.5,
+  "P@5": 0.2
+ },
+ {
+  "id": "g071",
+  "category": "typos",
+  "kind": "filter missing",
+  "question": "furnishd 1 bed flat larnaca",
+  "relevant": 9,
+  "pool": 41,
+  "relevant_outside_pool": 0,
+  "missing": [
+   "max_bedrooms"
+  ],
+  "vibes": [],
+  "capped": 0.56,
+  "P@5": 0.8
+ },
+ {
+  "id": "g002",
+  "category": "multi",
+  "kind": "filter too strict",
+  "question": "μονοκατοικία 4 υπνοδωμάτια με αυλή κοντά σε σχολείο και παιδική χαρά",
+  "relevant": 70,
+  "pool": 75,
+  "relevant_outside_pool": 46,
+  "missing": [],
+  "vibes": [
+   "family_friendly"
+  ],
+  "capped": 0.6,
+  "P@5": 0.8
+ },
+ {
+  "id": "g043",
+  "category": "semantic",
+  "kind": "filter missing",
+  "question": "somewhere that stays cool in August",
+  "relevant": 1481,
+  "pool": 2000,
+  "relevant_outside_pool": 0,
+  "missing": [
+   "feature air_conditioning"
+  ],
+  "vibes": [],
+  "capped": 0.8,
+  "P@5": 1.0
+ },
+ {
+  "id": "g059",
+  "category": "greek",
+  "kind": "filter missing",
+  "question": "vila me pisina konta sti thalassa",
+  "relevant": 90,
+  "pool": 266,
+  "relevant_outside_pool": 0,
+  "missing": [
+   "feature near_beach"
+  ],
+  "vibes": [],
+  "capped": 0.8,
+  "P@5": 1.0
+ },
+ {
+  "id": "g077",
+  "category": "multi",
+  "kind": "ranking miss",
+  "question": "family house with 4 bedrooms, garden and parking, max 500k",
+  "relevant": 12,
+  "pool": 29,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "family_friendly"
+  ],
+  "capped": 0.8,
+  "P@5": 1.0
+ },
+ {
+  "id": "g053",
+  "category": "greek",
+  "kind": "ranking miss",
+  "question": "πολυτελής βίλα με θέα",
+  "relevant": 49,
+  "pool": 94,
+  "relevant_outside_pool": 0,
+  "missing": [],
+  "vibes": [
+   "luxury"
+  ],
+  "capped": 0.9,
+  "P@5": 1.0
+ }
+]

@@ -20,6 +20,7 @@ class Filters(BaseModel):
 
     district: District | None = None
     type: PropertyType | None = None
+    types_any: list[PropertyType] = Field(default_factory=list)  # either/or: "house or villa"
     min_price: int | None = Field(default=None, ge=0)
     max_price: int | None = Field(default=None, ge=0)
     min_bedrooms: int | None = Field(default=None, ge=0)
@@ -35,6 +36,8 @@ class Filters(BaseModel):
             raise ValueError("min_bedrooms is greater than max_bedrooms")
         if set(self.features) & set(self.exclude_features):
             raise ValueError("a feature is both required and excluded")
+        if self.type is not None and self.types_any:
+            raise ValueError("use either type or types_any, not both")
         return self
 
     def to_sql(self) -> tuple[str, dict]:
@@ -49,6 +52,8 @@ class Filters(BaseModel):
             conds.append("district = %(f_district)s"); params["f_district"] = self.district.value
         if self.type:
             conds.append("type = %(f_type)s"); params["f_type"] = self.type.value
+        if self.types_any:
+            conds.append("type = ANY(%(f_types_any)s::text[])"); params["f_types_any"] = [t.value for t in self.types_any]
         if self.min_price is not None:
             conds.append("price >= %(f_min_price)s"); params["f_min_price"] = self.min_price
         if self.max_price is not None:

@@ -80,3 +80,21 @@ def test_filtering_after_the_top_k_loses_results_this_is_why_we_prefilter(conn):
     pre = vector_search(conn, QUERY, k=10, filters=f)
     top10_then_filter = [h for h in vector_search(conn, QUERY, k=10) if h["id"] in matching_ids(conn, f)]
     assert len(pre) == 10 and len(top10_then_filter) < len(pre)
+
+
+def test_types_any_becomes_sql_with_parameters():
+    where, params = Filters(types_any=["house", "villa"]).to_sql()
+    assert "type = ANY(%(f_types_any)s::text[])" in where
+    assert params["f_types_any"] == ["house", "villa"] and "villa" not in where
+
+
+def test_type_and_types_any_cannot_both_be_set():
+    with pytest.raises(ValidationError):
+        Filters(type="villa", types_any=["house", "villa"])
+
+
+def test_types_any_works_through_every_search(conn):
+    from cyprus_rag.hybrid import hybrid_search
+    ids = [r["id"] for r in hybrid_search(conn, "family home with garden", filters=Filters(types_any=["house", "villa"]))]
+    kinds = {(r["type"] if isinstance(r, dict) else r[0]) for r in conn.execute("SELECT type FROM listings WHERE id = ANY(%s)", (ids,)).fetchall()}
+    assert ids and kinds <= {"house", "villa"} and len(kinds) == 2

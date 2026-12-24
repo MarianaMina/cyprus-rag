@@ -20,8 +20,11 @@ The question may be in English or Greek. All listings are for sale.
 
 filters: only rules the person actually stated. Leave everything else empty.
 - "flat" means apartment. "3-bed" means min_bedrooms 3. "exactly 2 bedrooms" sets both limits.
+- Fill types_any only when the person names several types ("house or villa", "apartment or studio").
+  Then type stays empty. Use type for a single type. Never fill both.
 - "under 250k" means max_price 250000.
 - "sea view" is the feature sea_view. "near the beach" is near_beach. "near the marina" is near_marina.
+  "a view" ("with a view", "με θέα") with no other detail also means sea_view, our only view feature.
 - A feature the person does not want ("without a pool", "no garden") goes in exclude_features.
 
 semantic_query: the descriptive part for text search, such as "quiet family apartment".
